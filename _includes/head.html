@@ -4,6 +4,14 @@
 
 {% include seo.html %}
 
+<!-- Analytics: Counterscale (self-hosted) — auto-registers this site by data-site-id -->
+<script
+  id="counterscale-script"
+  data-site-id="zihang.201014.xyz"
+  src="https://counterscale.201014.xyz/tracker.js"
+  defer
+></script>
+
 <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
