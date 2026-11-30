@@ -1,0 +1,36 @@
+# 周子航 (Zihang Zhou) - 学术主页与研究档案
+
+> 个人学术主页: https://zihang.201014.xyz/
+> GitHub: https://github.com/Tonystarkw12
+> Google Scholar: https://scholar.google.com/citations?user=PS_CX0AAAAAJ
+> Hugging Face: https://huggingface.co/tonykw12
+> ModelScope: https://modelscope.cn/profile/tonykw12
+> 邮箱: zhou-zh23@mails.tsinghua.edu.cn
+
+## 个人简介
+周子航（Zihang Zhou），清华大学生命科学学院博士研究生，师从薛毅教授（[Rainbow Lab](http://rainbow.life.tsinghua.edu.cn)）。本科毕业于南方科技大学生命科学专业（综合 GPA 3.84/4）。
+研究方向聚焦于 **核磁共振与人工智能（NMR × AI）**、AI for Science、自旋动力学模拟器仿真闭环与多智能体（Agent）科研工具链开发。兼具分子生物学湿实验基础与计算生物学、大模型微调和工程架构交付能力。
+
+## 核心研究领域与贡献
+1. **NMR 脉冲序列生成模型 (Pulse Program Generation)**:
+   - 构建并微调面向 Bruker TopSpin 脉冲程序语言的领域专用大语言模型。
+   - 制作高质量脉冲程序数据集与多任务后训练微调套件。
+2. **多级物理正确性评估 Benchmark**:
+   - 围绕 9 个代表性测试用例构建多层级评测基准，打通 NMRSIM / 自旋模拟器建立语法与自旋密度矩阵演化闭环检验。
+3. **AI for Science 科研工具链与多智能体生态**:
+   - 研发从自然语言需求到 TopSpin 可执行脉冲代码、相循环计算以及多泳道时序可视化的全生命周期科研工具。
+
+## 代表性项目与开源工具
+- **NMR Agent (https://nmr.201014.xyz)**: AI 驱动的 NMR 脉冲程序开发全生命周期工具链平台。
+- **NMRagent ([GitHub](https://github.com/Tonystarkw12/NMRagent) / [在线服务](https://nmragent.201014.xyz))**: 面向 NMR 研究者的 AI 智能助手，融合 70+ 份领域手册的结构化 RAG 检索系统。
+- **GraphPulse ([GitHub](https://github.com/Tonystarkw12/graphpulse) / [在线服务](https://graphpulse.201014.xyz))**: TopSpin 风格交互式 NMR 脉冲时序与相循环多泳道可视化客户端（支持 Web、Windows、macOS、Linux）。
+- **nmrsim-py**: 基于第一性原理自旋密度矩阵动力学演算的物理仿真校验核。
+- **evalpulse ([GitHub](https://github.com/Tonystarkw12/evalpulseprogram))**: 兼容 DeepEval 的 NMR 脉冲程序多级评测基准与语义打分套件。
+- **pp2ast ([GitHub](https://github.com/Tonystarkw12/pp2ast))**: Bruker NMR 脉冲程序语法解析器与抽象语法树（AST）构建工具，支持 LSP 语言服务器。
+- **ccse / cc-switch-enhanced ([GitHub](https://github.com/Tonystarkw12/cc-switch-enhanced))**: 覆盖 53 个主流 AI 编程助手的一键模型与中转配置管理 CLI。
+- **可解释 RNA 能量模型与核酸设计 ([GitHub](https://github.com/Tonystarkw12/competition))**: 第一届全球大学生生命科学挑战赛优秀奖项目，融合纯 Python Turner 2004 物理引擎与基序级神经网络修正。
+
+## 荣誉与奖项
+- **第一届全球大学生生命科学挑战赛 优秀奖**（华北赛区·研究生组·赛道二：AI 基因编辑与核酸工具设计，2026 年 9 月）
+- **南方科技大学 年度优秀学生奖学金**（2019–2020 二等奖、2020–2021 三等奖）
+- **南方科技大学 入学优秀新生奖学金**（2019 年 11 月）
