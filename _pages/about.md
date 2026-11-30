@@ -77,7 +77,7 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [competition](https://github.com/Tonystarkw12/competition)：AI 驱动的可解释 RNA 能量模型与核酸工具设计
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython)：NMR 语义分析与 Python 工具集
 - [pp2label](https://github.com/Tonystarkw12/pp2label)：脉冲程序标注与微调数据工程
-- pp2sleepy：Bruker 脉冲程序验证器，将 AST/timeline 解释为 SLEEPY 自旋动力学演化
+- [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY)：Bruker 脉冲程序验证器，将 AST/timeline 解释为 SLEEPY 自旋动力学演化
 - [prodopy-wt](https://github.com/Tonystarkw12/prodopy-wt)：Python 科学工程工具
 
 ### 其他作品
@@ -185,7 +185,7 @@ I actively maintain the following NMR AI, RNA, and scientific software repositor
 - [competition](https://github.com/Tonystarkw12/competition): Interpretable RNA energy model & nucleic acid tool design
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython): Python tools for NMR simulation, semantic parsing & analysis
 - [pp2label](https://github.com/Tonystarkw12/pp2label): Pulse program annotation & dataset curation
-- pp2sleepy: Bruker pulse program validator interpreting AST/timeline as SLEEPY spin-dynamics evolution
+- [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY): Bruker pulse program validator interpreting AST/timeline as SLEEPY spin-dynamics evolution
 - [prodopy-wt](https://github.com/Tonystarkw12/prodopy-wt): Scientific Python engineering utilities
 
 ### Other Creative Works
