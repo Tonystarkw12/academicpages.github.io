@@ -75,8 +75,9 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain)：NMR 脉冲程序大模型后训练套件（SFT + RL/GRPO），统一管理课程微调与物理验证
 - [topspincli](https://github.com/Tonystarkw12/topspincli)：Bruker TopSpin 命令行工具，支持 NMR 数据集检查、NMRSIM 物理仿真、FID 处理、数据导出与基准评分
 - [competition](https://github.com/Tonystarkw12/competition)：AI 驱动的可解释 RNA 能量模型与核酸工具设计
-- [spinachpython](https://github.com/Tonystarkw12/spinachpython)：NMR 语义分析与 Python 工具集
+- [spinachpython](https://github.com/Tonystarkw12/spinachpython)：Bruker .pp 脉冲程序到 Spinach 仿真，输出 FID 并做时域/频域质量评估
 - [pp2label](https://github.com/Tonystarkw12/pp2label)：脉冲程序标注与微调数据工程
+- pp2po：脉冲程序 Product Operator 形式化仿真与物理语义评分工具
 - [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY)：Bruker 脉冲程序验证器，将 AST/timeline 解释为 SLEEPY 自旋动力学演化
 - [prodopy-wt](https://github.com/Tonystarkw12/prodopy-wt)：Python 科学工程工具
 
@@ -93,7 +94,8 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - **AI 与模型后训练 / 强化学习对齐**：精通 SFT、DPO、GRPO、RLHF、RLVR 等大语言模型后训练技术；熟练掌握 **LLaMA-Factory、ms-swift** 等主流微调与强化学习对齐框架；熟练进行领域数据集构建、微调对齐与多级评测 benchmark 设计
 - **AI Agent 与 RAG 智能体技术**：熟练掌握 **LangChain、LangGraph、RAG（检索增强生成）** 等 Agent 架构与多 Agent 协同流，精通工具调用（Tool Use）与科学知识库检索
 - **Agent 生态与工具链适配 (Skills / CLI / MCP / Plugins)**：精通 Skills、CLI 工具链、MCP（Model Context Protocol）协议与 Plugins 插件生态扩展；具备针对 **Claude Code、OpenClaw、Pi、DSH、Codex** 等多 Agent 平台与客户端的深度生态适配、跨智能体协议打通与工具集成能力
-- **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，后端 Python / FastAPI / Node.js，数据库 SQLite / Vector DB / Redis，DevOps Docker / Linux / Git / CI/CD 及自托管服务高可用运维）
+- **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis，DevOps Docker / Linux / Git / CI/CD 及自托管服务高可用运维）
+- **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）的构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
 - **计算生物学与分子模拟**：熟练掌握分子对接（Molecular Docking）、分子动力学模拟（Molecular Dynamics, MD）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
 
 兴趣
@@ -183,8 +185,9 @@ I actively maintain the following NMR AI, RNA, and scientific software repositor
 - [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain): Pulse program LLM post-training suite (SFT + RL/GRPO) for autonomous NMR pulse sequence design
 - [topspincli](https://github.com/Tonystarkw12/topspincli): CLI toolkit for Bruker TopSpin — dataset inspection, NMRSIM physical simulation, FID processing, data export & benchmark scoring
 - [competition](https://github.com/Tonystarkw12/competition): Interpretable RNA energy model & nucleic acid tool design
-- [spinachpython](https://github.com/Tonystarkw12/spinachpython): Python tools for NMR simulation, semantic parsing & analysis
+- [spinachpython](https://github.com/Tonystarkw12/spinachpython): Bridges Bruker .pp pulse programs to Spinach simulation, outputting FID with time-/frequency-domain quality assessment
 - [pp2label](https://github.com/Tonystarkw12/pp2label): Pulse program annotation & dataset curation
+- pp2po: Product Operator formalization simulation & physical semantic scoring for pulse programs
 - [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY): Bruker pulse program validator interpreting AST/timeline as SLEEPY spin-dynamics evolution
 - [prodopy-wt](https://github.com/Tonystarkw12/prodopy-wt): Scientific Python engineering utilities
 
@@ -201,7 +204,8 @@ Technical Skills
 - **AI & LLM Alignment / Post-Training**: Expert in SFT, DPO, GRPO, RLHF, RLVR, and large language model post-training pipelines; proficient in mainstream fine-tuning and alignment frameworks including **LLaMA-Factory** and **ms-swift**; domain dataset engineering and multi-tier benchmark design
 - **AI Agents & RAG Frameworks**: Proficient in **LangChain, LangGraph, RAG (Retrieval-Augmented Generation)**, multi-agent workflows, autonomous tool calling (Tool Use), and scientific knowledge base construction
 - **Agent Ecosystem & Toolchain Adaptation (Skills / CLI / MCP / Plugins)**: Expert in designing and developing Skills, CLI toolchains, MCP (Model Context Protocol), and Plugins; specialized in deep multi-agent ecosystem adaptation across **Claude Code, OpenClaw, Pi, DSH, Codex**, etc.
-- **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Backend: Python / FastAPI / Node.js; Data: SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git / CI/CD and self-hosted cloud platform management)
+- **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git / CI/CD and self-hosted cloud platform management)
+- **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
 - **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking and Molecular Dynamics (MD) simulations; expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
 
 Personal Interests
