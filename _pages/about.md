@@ -73,8 +73,8 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [evalpulse](https://github.com/Tonystarkw12/evalpulseprogram)：兼容 DeepEval 的 NMR 脉冲程序多级评测基准与语义打分套件
 - [pp2ast](https://github.com/Tonystarkw12/pp2ast)：Bruker NMR 脉冲程序语法解析器与抽象语法树（AST）构建工具，支持结构分析与 LSP 语言服务器
 - [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain)：NMR 脉冲程序大模型后训练套件（SFT + RL/GRPO），统一管理课程微调与物理验证
-- [topspincli](https://github.com/Tonystarkw12/topspincli)：Bruker TopSpin 命令行操控与批处理/NMRSIM 自动化工具链
-- [topspinRE](https://github.com/Tonystarkw12/topspinRE)：Bruker 脉冲程序逆向工程与 AST 结构化解析工具
+- [topspincli](https://github.com/Tonystarkw12/topspincli)：Bruker TopSpin 命令行工具，支持 NMR 数据集检查、NMRSIM 物理仿真、FID 处理、数据导出与基准评分
+- [topspinRE](https://github.com/Tonystarkw12/topspinRE)：Bruker 脉冲程序与 AST 结构化解析工具
 - [competition](https://github.com/Tonystarkw12/competition)：AI 驱动的可解释 RNA 能量模型与核酸工具设计
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython)：NMR 语义分析与 Python 工具集
 - [pp2label](https://github.com/Tonystarkw12/pp2label)：脉冲程序标注与微调数据工程
@@ -181,8 +181,8 @@ I actively maintain the following NMR AI, RNA, and scientific software repositor
 - [evalpulse](https://github.com/Tonystarkw12/evalpulseprogram): DeepEval-compatible evaluation benchmark & semantic testing suite for NMR pulse sequences
 - [pp2ast](https://github.com/Tonystarkw12/pp2ast): Bruker NMR pulse program parser into structured ASTs with tree-sitter support, visualization & LSP IDE integration
 - [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain): Pulse program LLM post-training suite (SFT + RL/GRPO) for autonomous NMR pulse sequence design
-- [topspincli](https://github.com/Tonystarkw12/topspincli): Command-line harness for Bruker TopSpin automation, batch processing & NMRSIM simulations
-- [topspinRE](https://github.com/Tonystarkw12/topspinRE): Reverse engineering & AST parsing toolkit for Bruker TopSpin pulse programs
+- [topspincli](https://github.com/Tonystarkw12/topspincli): CLI toolkit for Bruker TopSpin — dataset inspection, NMRSIM physical simulation, FID processing, data export & benchmark scoring
+- [topspinRE](https://github.com/Tonystarkw12/topspinRE): AST parsing toolkit for Bruker TopSpin pulse programs
 - [competition](https://github.com/Tonystarkw12/competition): Interpretable RNA energy model & nucleic acid tool design
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython): Python tools for NMR simulation, semantic parsing & analysis
 - [pp2label](https://github.com/Tonystarkw12/pp2label): Pulse program annotation & dataset curation
