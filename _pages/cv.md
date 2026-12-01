@@ -1,4 +1,5 @@
 ---
+sitemap: true
 layout: archive
 title: "CV"
 permalink: /cv/
