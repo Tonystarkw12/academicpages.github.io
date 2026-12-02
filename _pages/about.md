@@ -26,6 +26,11 @@ redirect_from:
 - **科研数据工程**：制作高质量 NMR pulse program 微调数据集
 - **AI 科研工具**：开发帮助研究者生成、解析、比较和验证脉冲程序的工具
 
+科研方向与项目简述
+--------------
+
+我的科研主线是**面向 NMR 脉冲程序的领域大模型生成与严谨评测**：通过 SFT、DPO、GRPO 等方法微调领域语言模型，将自然语言需求转化为符合语法与物理约束的 Bruker 脉冲程序；并打通 NMRSIM 模拟验证，构建涵盖可观测量匹配、严格评分与仿真覆盖度的多级 benchmark，定量评估生成序列的物理正确性。围绕这一主线，我构建了 NMRagent、GraphPulse、nmr-posttrain、evalpulse 与 pp2ast、pp2po、pp2sleepy、spinachpython、topspincli 等工具，覆盖知识检索、脉冲程序解析、后训练、仿真验证与交互式可视化的完整流程。此外，我参与 AI 驱动的可解释 RNA 能量模型项目，将热力学引擎与神经网络修正结合，用于 RNA 自由能计算和温度响应型核酸工具设计。
+
 荣誉与竞赛
 ------
 
@@ -85,7 +90,8 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 
 - [ccse](https://ccswitch.201014.xyz/)（[GitHub 仓库](https://github.com/Tonystarkw12/cc-switch-enhanced)）：Claude Code Switch Enhanced 增强切换工具与服务
 - [星灵小说站](https://xingling.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/xingling)）：展示长篇小说《星灵一》与相关创作的个人站点
-- [AI 情侣匹配](https://ailove.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/AIlove)）：个人开发的 AI 匹配应用
+- [AI 情侣匹配](https://ailove.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/AIlove)）：个人开发的 AI 匹配应用，提供微信、支付宝、抖音三平台小程序客户端
+- **游戏 Demo**：独立开发的 GalGame 剧情体验 + 卡牌战斗游戏 Demo，已实现联机与手柄支持，并配有鸿蒙、iOS 客户端
 - [长篇小说《星灵一》](https://fanqienovel.com/page/7513553317675420734?enter_from=search)：围绕“人为什么活着”展开的科幻小说；累计写作约 57 万字
 
 技能
@@ -94,8 +100,9 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - **AI 与模型后训练 / 强化学习对齐**：精通 SFT、DPO、GRPO、RLHF、RLVR 等大语言模型后训练技术；熟练掌握 **LLaMA-Factory、ms-swift** 等主流微调与强化学习对齐框架；精通多模态微调与 OPSD 在线/序列蒸馏；熟练进行领域数据集构建、微调对齐与多级评测 benchmark 设计
 - **AI Agent 与 RAG 智能体技术**：熟练掌握 **LangChain、LangGraph、RAG（检索增强生成）** 等 Agent 架构与多 Agent 协同流，精通工具调用（Tool Use）与科学知识库检索
 - **Agent 生态与工具链适配 (Skills / CLI / MCP / Plugins)**：精通 Skills、CLI 工具链、MCP（Model Context Protocol）协议与 Plugins 插件生态扩展；具备针对 **Claude Code、OpenClaw、Pi、DSH、Codex** 等多 Agent 平台与客户端的深度生态适配、跨智能体协议打通与工具集成能力
-- **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，桌面 Rust / Tauri，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis，DevOps Docker / Linux / Git 及自托管服务高可用运维），精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）的构建与自动化交付
+- **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，桌面 Rust / Tauri，移动端 鸿蒙 / iOS，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis，DevOps Docker / Linux / Git 及自托管服务高可用运维），精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）的构建与自动化交付
 - **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）的构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
+- **移动端与小程序开发**：熟悉鸿蒙、iOS 客户端开发，以及微信、支付宝、抖音三平台小程序开发与跨端交付
 - **计算生物学与分子模拟**：熟练掌握分子对接（Molecular Docking）、分子动力学模拟（Molecular Dynamics, MD）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
 
 兴趣
@@ -134,6 +141,11 @@ Research Interests
 - **Model Evaluation & Benchmarking**: Building multi-tier benchmarks (observable coarse matching, strict scoring, simulation coverage) and validating generative quality using NMRSIM simulation.
 - **Scientific Data Engineering**: Curating and auditing high-quality NMR pulse program datasets for domain alignment.
 - **AI Scientific Tooling**: Building interactive tools and AI agents to generate, parse, compare, and verify pulse sequences.
+
+Research & Project Summary
+--------------------------
+
+My research centers on **domain-specific LLM generation and rigorous evaluation for NMR pulse programs**. I fine-tune domain models with methods such as SFT, DPO, and GRPO to translate natural-language requirements into syntactically and physically valid Bruker pulse programs. I also integrate NMRSIM simulation into multi-tier benchmarks covering observable matching, strict scoring, and simulation coverage to quantitatively assess the physical correctness of generated sequences. This work is supported by a toolchain spanning knowledge retrieval, parsing, post-training, simulation-based validation, and interactive visualization, including NMRagent, GraphPulse, nmr-posttrain, evalpulse, pp2ast, pp2po, pp2sleepy, spinachpython, and topspincli. I have also contributed to an AI-driven interpretable RNA energy model that combines a thermodynamic engine with neural-network correction for RNA free-energy calculation and temperature-responsive nucleic-acid tool design.
 
 Honors & Competitions
 ---------------------
@@ -195,7 +207,8 @@ I actively maintain the following NMR AI, RNA, and scientific software repositor
 
 - [ccse](https://ccswitch.201014.xyz/) ([GitHub](https://github.com/Tonystarkw12/cc-switch-enhanced)): Claude Code Switch Enhanced configuration manager & live service
 - [Xingling Novel Portal](https://xingling.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/xingling)): Personal website showcasing the sci-fi novel *Xingling I* and related creations
-- [AI Match](https://ailove.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/AIlove)): An experimental AI matching web application
+- [AI Match](https://ailove.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/AIlove)): An AI matching application with mini-program clients for WeChat, Alipay, and Douyin
+- **Game Demo**: An independently developed GalGame-style narrative experience with card-based combat, supporting online multiplayer and gamepad input, with HarmonyOS and iOS clients
 - [Sci-Fi Novel *Xingling I*](https://fanqienovel.com/page/7513553317675420734?enter_from=search): Long-form hard sci-fi exploring "why humanity lives" (~570k words written)
 
 Technical Skills
@@ -204,8 +217,9 @@ Technical Skills
 - **AI & LLM Alignment / Post-Training**: Expert in SFT, DPO, GRPO, RLHF, RLVR, and large language model post-training pipelines; proficient in mainstream fine-tuning and alignment frameworks including **LLaMA-Factory** and **ms-swift**; expert in multimodal fine-tuning and OPSD online/sequential distillation; domain dataset engineering and multi-tier benchmark design
 - **AI Agents & RAG Frameworks**: Proficient in **LangChain, LangGraph, RAG (Retrieval-Augmented Generation)**, multi-agent workflows, autonomous tool calling (Tool Use), and scientific knowledge base construction
 - **Agent Ecosystem & Toolchain Adaptation (Skills / CLI / MCP / Plugins)**: Expert in designing and developing Skills, CLI toolchains, MCP (Model Context Protocol), and Plugins; specialized in deep multi-agent ecosystem adaptation across **Claude Code, OpenClaw, Pi, DSH, Codex**, etc.
-- **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Desktop: Rust / Tauri; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git and self-hosted cloud platform management), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
+- **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Desktop: Rust / Tauri; Mobile: HarmonyOS / iOS; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git and self-hosted cloud platform management), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
 - **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
+- **Mobile & Mini-Program Development**: Proficient in HarmonyOS and iOS client development, plus WeChat, Alipay, and Douyin mini-program development and cross-platform delivery
 - **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking and Molecular Dynamics (MD) simulations; expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
 
 Personal Interests
