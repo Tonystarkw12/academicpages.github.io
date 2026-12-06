@@ -57,6 +57,7 @@ redirect_from:
 * **年度优秀学生二等奖**，南方科技大学，2019 – 2020 学年
 * **年度优秀学生三等奖**，南方科技大学，2020 – 2021 学年
 * **入学优秀新生奖学金**，南方科技大学，2019 年 11 月
+* **Step Thesis 计划入选**：成功申请 Step Thesis 计划，获 1000 元 token 奖金
 
 技能
 ======
@@ -129,6 +130,7 @@ Honors & Competitions
 * **Outstanding Student Scholarship (2nd Prize)**, Southern University of Science and Technology, Academic Year 2019 – 2020
 * **Outstanding Student Scholarship (3rd Prize)**, Southern University of Science and Technology, Academic Year 2020 – 2021
 * **Outstanding Freshman Scholarship**, Southern University of Science and Technology, Nov 2019
+* **Step Thesis Program**: Selected for the Step Thesis program, awarded ¥1000 in token credits
 
 Technical Skills
 ================

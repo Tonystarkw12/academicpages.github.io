@@ -41,6 +41,7 @@ redirect_from:
   - 链接：[代码仓库](https://github.com/Tonystarkw12/competition) · [赛事官网](https://competition.openlifesci-alliance.org)
 - **南方科技大学 年度优秀学生奖学金**：二等奖（2019 – 2020 学年）、三等奖（2020 – 2021 学年）
 - **南方科技大学 入学优秀新生奖学金**（2019 年 11 月）
+- **Step Thesis 计划入选**：成功申请 Step Thesis 计划，获 1000 元 token 奖金
 
 项目
 ----
@@ -167,6 +168,7 @@ Honors & Competitions
   - Links: [Code Repository](https://github.com/Tonystarkw12/competition) · [Official Site](https://competition.openlifesci-alliance.org)
 - **SUSTech Outstanding Student Scholarship**: 2nd Prize (AY 2019–2020), 3rd Prize (AY 2020–2021)
 - **SUSTech Outstanding Freshman Scholarship** (Nov 2019)
+- **Step Thesis Program**: Selected for the Step Thesis program, awarded ¥1000 in token credits
 
 Featured Projects
 -----------------
