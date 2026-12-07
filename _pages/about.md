@@ -29,7 +29,7 @@ redirect_from:
 科研方向与项目简述
 --------------
 
-我的科研主线是**面向 NMR 脉冲程序的领域大模型生成与严谨评测**：通过 SFT、DPO、GRPO 等方法微调领域语言模型，将自然语言需求转化为符合语法与物理约束的 Bruker 脉冲程序；并打通 NMRSIM 模拟验证，构建涵盖可观测量匹配、严格评分与仿真覆盖度的多级 benchmark，定量评估生成序列的物理正确性。围绕这一主线，我构建了 NMRagent、GraphPulse、nmr-posttrain、evalpulse 与 pp2ast、pp2po、pp2sleepy、spinachpython、topspincli 等工具，覆盖知识检索、脉冲程序解析、后训练、仿真验证与交互式可视化的完整流程。此外，我参与 AI 驱动的可解释 RNA 能量模型项目，将热力学引擎与神经网络修正结合，用于 RNA 自由能计算和温度响应型核酸工具设计；在分子动力学方法学上，亦开展基于 OpenEvolve 的多时间步长（MTS）朗之万积分器进化与 OpenMM 全原子迁移研究，系统剖析 AI 进化算法对代理基准的过拟合机制。
+我的科研主线是**面向 NMR 脉冲程序的领域大模型生成与严谨评测**：通过 SFT、DPO、GRPO 等方法微调领域语言模型，将自然语言需求转化为符合语法与物理约束的 Bruker 脉冲程序；并打通 NMRSIM 模拟验证，构建涵盖可观测量匹配、严格评分与仿真覆盖度的多级 benchmark，定量评估生成序列的物理正确性。围绕这一主线，我构建了 NMRagent、GraphPulse、nmr-posttrain、evalpulse 与 pp2ast、pp2po、pp2sleepy、spinachpython、topspincli 等工具，覆盖知识检索、脉冲程序解析、后训练、仿真验证与交互式可视化的完整流程；并以 Lean 4 形式化验证（NMRLean）为脉冲程序建立可证明的精确性质检查（相位循环、梯度矩、采集页脚等）。此外，我参与 AI 驱动的可解释 RNA 能量模型项目，将热力学引擎与神经网络修正结合，用于 RNA 自由能计算和温度响应型核酸工具设计；在分子动力学方法学上，亦开展基于 OpenEvolve 的多时间步长（MTS）朗之万积分器进化与 OpenMM 全原子迁移研究，系统剖析 AI 进化算法对代理基准的过拟合机制。
 
 荣誉与竞赛
 ------
@@ -88,6 +88,7 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [topspincli](https://github.com/Tonystarkw12/topspincli)：Bruker TopSpin 命令行工具，支持 NMR 数据集检查、NMRSIM 物理仿真、FID 处理、数据导出与基准评分
 - [competition](https://github.com/Tonystarkw12/competition)：AI 驱动的可解释 RNA 能量模型与核酸工具设计
 - [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve)（[技术报告 PDF](https://github.com/Tonystarkw12/mts-langevin-evolve/blob/master/paper/paper.pdf)）：基于 OpenEvolve 的抗共振多时间步长（MTS）朗之万积分器进化基准与 OpenMM 全原子迁移负结果/方法论案例研究
+- [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean)：NMR 领域的 Lean 4 形式化验证，对常规 1D–3D Bruker 脉冲程序做精确检查与物理评估（相位循环、梯度矩、采集页脚、Hahn/INEPT 理想自旋动力学），输出可证明的精确性质证书
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython)：Bruker .pp 脉冲程序到 Spinach 仿真，输出 FID 并做时域/频域质量评估
 - [pp2label](https://github.com/Tonystarkw12/pp2label)：脉冲程序标注与微调数据工程
 - pp2po：脉冲程序 Product Operator 形式化仿真与物理语义评分工具
@@ -99,7 +100,7 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [ccse](https://ccswitch.201014.xyz/)（[GitHub 仓库](https://github.com/Tonystarkw12/cc-switch-enhanced)）：Claude Code Switch Enhanced 增强切换工具与服务
 - [星灵小说站](https://xingling.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/xingling)）：展示长篇小说《星灵一》与相关创作的个人站点
 - [AI 情侣匹配](https://ailove.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/AIlove)）：个人开发的 AI 匹配应用，提供微信、支付宝、抖音三平台小程序客户端
-- **游戏 Demo**：独立开发的 GalGame 剧情体验 + 卡牌战斗游戏 Demo，已实现联机与手柄支持，并配有鸿蒙、iOS 客户端
+- **游戏 Demo**：独立开发的 GalGame 剧情体验 + 卡牌战斗游戏 Demo，已实现联机与手柄支持，并配有鸿蒙、iOS、Android 客户端
 - [长篇小说《星灵一》](https://fanqienovel.com/page/7513553317675420734?enter_from=search)：围绕“人为什么活着”展开的科幻小说；累计写作约 57 万字
 
 技能
@@ -108,11 +109,12 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - **深度学习与模型架构**：熟悉 **CNN、RNN、GNN** 等主流深度学习技术与网络范式；深度理解 **Transformer** 架构原理（注意力机制、位置编码与训练动态），具备从零搭建与自主训练模型的能力
 - **AI 与模型后训练 / 强化学习对齐**：精通 SFT、DPO、GRPO、RLHF、RLVR 等大语言模型后训练技术；熟练掌握 **LLaMA-Factory、ms-swift** 等主流微调与强化学习对齐框架；精通多模态微调与 OPSD 在线/序列蒸馏；熟练进行领域数据集构建、微调对齐与多级评测 benchmark 设计
 - **AI Agent 与 RAG 智能体技术**：熟练掌握 **LangChain、LangGraph、RAG（检索增强生成）** 等 Agent 架构与多 Agent 协同流，精通工具调用（Tool Use）与科学知识库检索
+- **AI 本地化部署与工作流平台**：熟悉 Ollama、vLLM、sglang、strata 引擎等 AI 本地化部署推理软件；熟悉 Dify、n8n 等工作流软件与 ComfyUI 图像/视频生成、personal agents 软件
 - **Agent 生态与工具链适配 (Skills / CLI / MCP / Plugins)**：精通 Skills、CLI 工具链、MCP（Model Context Protocol）协议与 Plugins 插件生态扩展；具备针对 **Claude Code、OpenClaw、Pi、DSH、Codex** 等多 Agent 平台与客户端的深度生态适配、跨智能体协议打通与工具集成能力
 - **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，桌面 Rust / Tauri，移动端 鸿蒙 / iOS，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis，DevOps Docker / Linux / Git 及自托管服务高可用运维），精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）的构建与自动化交付
 - **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）的构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
-- **移动端与小程序开发**：熟悉鸿蒙、iOS 客户端开发，以及微信、支付宝、抖音三平台小程序开发与跨端交付
-- **计算生物学与分子模拟**：熟练掌握分子对接（Molecular Docking）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
+- **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付，主要来自星灵（Xingling）游戏项目；微信、支付宝、抖音三平台小程序开发主要来自 AIlove 项目
+- **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、基于深度学习的 mxfold 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
 
 兴趣
 ----
@@ -155,7 +157,7 @@ Research Interests
 Research & Project Summary
 --------------------------
 
-My research centers on **domain-specific LLM generation and rigorous evaluation for NMR pulse programs**. I fine-tune domain models with methods such as SFT, DPO, and GRPO to translate natural-language requirements into syntactically and physically valid Bruker pulse programs. I also integrate NMRSIM simulation into multi-tier benchmarks covering observable matching, strict scoring, and simulation coverage to quantitatively assess the physical correctness of generated sequences. This work is supported by a toolchain spanning knowledge retrieval, parsing, post-training, simulation-based validation, and interactive visualization, including NMRagent, GraphPulse, nmr-posttrain, evalpulse, pp2ast, pp2po, pp2sleepy, spinachpython, and topspincli. I have also contributed to an AI-driven interpretable RNA energy model that combines a thermodynamic engine with neural-network correction for RNA free-energy calculation and temperature-responsive nucleic-acid tool design. In molecular dynamics methodology, I used OpenEvolve to evolve anti-resonance multiple-time-step (MTS) Langevin integrators and validated them in all-atom OpenMM to analyze surrogate overfitting in AI-driven algorithm discovery.
+My research centers on **domain-specific LLM generation and rigorous evaluation for NMR pulse programs**. I fine-tune domain models with methods such as SFT, DPO, and GRPO to translate natural-language requirements into syntactically and physically valid Bruker pulse programs. I also integrate NMRSIM simulation into multi-tier benchmarks covering observable matching, strict scoring, and simulation coverage to quantitatively assess the physical correctness of generated sequences. This work is supported by a toolchain spanning knowledge retrieval, parsing, post-training, simulation-based validation, and interactive visualization, including NMRagent, GraphPulse, nmr-posttrain, evalpulse, pp2ast, pp2po, pp2sleepy, spinachpython, and topspincli; I further establish machine-checkable formal verification of pulse programs with Lean 4 (NMRLean), proving exact properties such as phase cycles, gradient moments, and acquisition footers. I have also contributed to an AI-driven interpretable RNA energy model that combines a thermodynamic engine with neural-network correction for RNA free-energy calculation and temperature-responsive nucleic-acid tool design. In molecular dynamics methodology, I used OpenEvolve to evolve anti-resonance multiple-time-step (MTS) Langevin integrators and validated them in all-atom OpenMM to analyze surrogate overfitting in AI-driven algorithm discovery.
 
 Honors & Competitions
 ---------------------
@@ -215,6 +217,7 @@ I actively maintain the following NMR AI, RNA, molecular simulation, and scienti
 - [topspincli](https://github.com/Tonystarkw12/topspincli): CLI toolkit for Bruker TopSpin — dataset inspection, NMRSIM physical simulation, FID processing, data export & benchmark scoring
 - [competition](https://github.com/Tonystarkw12/competition): Interpretable RNA energy model & nucleic acid tool design
 - [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve) ([Technical Report PDF](https://github.com/Tonystarkw12/mts-langevin-evolve/blob/master/paper/paper.pdf)): OpenEvolve benchmark for anti-resonance MTS Langevin integrators and all-atom OpenMM negative-transfer / methodology case study
+- [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean): Lean 4 formal verification for NMR — exact checking and physical assessment of routine 1D–3D Bruker pulse programs (phase cycles, gradient moments, acquisition footers, ideal Hahn/INEPT spin dynamics) with machine-checkable property certificates
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython): Bridges Bruker .pp pulse programs to Spinach simulation, outputting FID with time-/frequency-domain quality assessment
 - [pp2label](https://github.com/Tonystarkw12/pp2label): Pulse program annotation & dataset curation
 - pp2po: Product Operator formalization simulation & physical semantic scoring for pulse programs
@@ -226,7 +229,7 @@ I actively maintain the following NMR AI, RNA, molecular simulation, and scienti
 - [ccse](https://ccswitch.201014.xyz/) ([GitHub](https://github.com/Tonystarkw12/cc-switch-enhanced)): Claude Code Switch Enhanced configuration manager & live service
 - [Xingling Novel Portal](https://xingling.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/xingling)): Personal website showcasing the sci-fi novel *Xingling I* and related creations
 - [AI Match](https://ailove.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/AIlove)): An AI matching application with mini-program clients for WeChat, Alipay, and Douyin
-- **Game Demo**: An independently developed GalGame-style narrative experience with card-based combat, supporting online multiplayer and gamepad input, with HarmonyOS and iOS clients
+- **Game Demo**: An independently developed GalGame-style narrative experience with card-based combat, supporting online multiplayer and gamepad input, with HarmonyOS, iOS, and Android clients
 - [Sci-Fi Novel *Xingling I*](https://fanqienovel.com/page/7513553317675420734?enter_from=search): Long-form hard sci-fi exploring "why humanity lives" (~570k words written)
 
 Technical Skills
@@ -235,11 +238,12 @@ Technical Skills
 - **Deep Learning & Model Architectures**: Familiar with **CNN, RNN, GNN**, and classic deep learning paradigms; deep understanding of the **Transformer** architecture (attention mechanisms, positional encoding, training dynamics), capable of implementing and training models from scratch
 - **AI & LLM Alignment / Post-Training**: Expert in SFT, DPO, GRPO, RLHF, RLVR, and large language model post-training pipelines; proficient in mainstream fine-tuning and alignment frameworks including **LLaMA-Factory** and **ms-swift**; expert in multimodal fine-tuning and OPSD online/sequential distillation; domain dataset engineering and multi-tier benchmark design
 - **AI Agents & RAG Frameworks**: Proficient in **LangChain, LangGraph, RAG (Retrieval-Augmented Generation)**, multi-agent workflows, autonomous tool calling (Tool Use), and scientific knowledge base construction
+- **AI Local Deployment & Workflow Platforms**: Familiar with AI local deployment inference software such as Ollama, vLLM, sglang, and the Strata engine; familiar with workflow software such as Dify and n8n, ComfyUI image/video generation, and personal agents software
 - **Agent Ecosystem & Toolchain Adaptation (Skills / CLI / MCP / Plugins)**: Expert in designing and developing Skills, CLI toolchains, MCP (Model Context Protocol), and Plugins; specialized in deep multi-agent ecosystem adaptation across **Claude Code, OpenClaw, Pi, DSH, Codex**, etc.
 - **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Desktop: Rust / Tauri; Mobile: HarmonyOS / iOS; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git and self-hosted cloud platform management), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
 - **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
-- **Mobile & Mini-Program Development**: Proficient in HarmonyOS and iOS client development, plus WeChat, Alipay, and Douyin mini-program development and cross-platform delivery
-- **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking and Molecular Dynamics (MD / OpenMM) simulations; expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
+- **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, mainly from the Xingling game project; WeChat, Alipay, and Douyin mini-program development mainly from the AIlove project
+- **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, deep-learning-based mxfold, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
 
 Personal Interests
 ------------------
