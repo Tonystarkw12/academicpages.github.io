@@ -56,7 +56,7 @@ redirect_from:
 
 [nmragent.201014.xyz](https://nmragent.201014.xyz) · [GitHub 仓库](https://github.com/Tonystarkw12/NMRagent)
 
-帮助 NMR 研究者生成、解析、比较和验证脉冲程序的 Agent 智能助手与服务平台，结合 70+ 份领域手册构建的结构化知识库与 RAG 检索。
+帮助 NMR 研究者生成、解析、比较和验证脉冲程序的 Agent 智能助手与服务平台，融合 **llmwiki 个人知识库、RAG 混合检索（BM25 + 向量）与 JEV 意图识别**（多模态 JEV 模型 **pplx-decider 27b**）等多种 AI 技术，Agent 具备多模态能力。
 
 ### GraphPulse —— NMR 脉冲序列时序图可视化
 
@@ -114,7 +114,7 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，桌面 Rust / Tauri，移动端 鸿蒙 / iOS，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis，DevOps Docker / Linux / Git 及自托管服务高可用运维），精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）的构建与自动化交付
 - **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）的构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
 - **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付，主要来自星灵（Xingling）游戏项目；微信、支付宝、抖音三平台小程序开发主要来自 AIlove 项目
-- **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、基于深度学习的 mxfold 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
+- **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、ViennaRNA 包如 RNAfold、基于深度学习的 mxfold / mxfold2 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
 
 兴趣
 ----
@@ -185,7 +185,7 @@ An end-to-end platform for generating and benchmarking NMR pulse sequences with 
 
 [nmragent.201014.xyz](https://nmragent.201014.xyz) · [GitHub Repository](https://github.com/Tonystarkw12/NMRagent)
 
-An intelligent agent assistant and web platform for NMR researchers, supporting pulse sequence generation, parsing, comparison, and verification backed by structured RAG retrieval over 70+ technical manuals.
+An intelligent agent assistant and web platform for NMR researchers, supporting pulse sequence generation, parsing, comparison, and verification. It fuses **llmwiki personal knowledge base, hybrid RAG retrieval (BM25 + vector), and JEV intent recognition** (multimodal JEV model **pplx-decider 27b**) — a multimodal agent reflecting a systematic command of diverse AI techniques.
 
 ### GraphPulse —— Interactive Pulse Sequence Diagram Visualizer
 
@@ -243,7 +243,7 @@ Technical Skills
 - **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Desktop: Rust / Tauri; Mobile: HarmonyOS / iOS; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git and self-hosted cloud platform management), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
 - **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
 - **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, mainly from the Xingling game project; WeChat, Alipay, and Douyin mini-program development mainly from the AIlove project
-- **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, deep-learning-based mxfold, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
+- **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, ViennaRNA package such as RNAfold, deep-learning-based mxfold / mxfold2, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
 
 Personal Interests
 ------------------

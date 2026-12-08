@@ -29,7 +29,7 @@ redirect_from:
   * 微调 NMR pulse program 生成模型（Qwen3.5-27B，SFT + DPO，自建 1,800+ 偏好对训练数据）
   * 构建 NMR pulse program 评测基准：observable 粗匹配 + strict score + coverage/confidence 多级架构，50 文件 / 2,192 条有效语句回归验证，并行化结果逐字节一致
   * 打通 NMRSIM 验证闭环：AI 生成程序与官方程序在规范化 pulse pattern 层面做等价性评测
-  * 构建 NMR 知识库与 RAG 检索：70+ 份 Bruker/NMR 手册结构化入库，支撑生成与检索
+  * 自研 NMRagent 智能体：融合 **llmwiki 个人知识库、RAG 混合检索（BM25 + 向量）与 JEV 意图识别**（多模态 JEV 模型 **pplx-decider 27b**）等多种 AI 技术，Agent 具备多模态能力，体现对多种 AI 技术的系统性理解；构建 70+ 份 Bruker/NMR 手册结构化知识库支撑生成与检索
   * 修正与标注 Bruker 脉冲序列解析（phase cycle、多通道脉冲、梯度、shape envelope 等）
 * 2021.10 – 2022.05：细胞间黏附信号通路与 IP7-RhoGAP 互作机制研究，南方科技大学（指导老师：饶枫 教授）
   * 作为发起人组织 5 人竞赛科研团队，聚焦 RhoA/ROCK 与 IP6K2/IP7 调控细胞间黏附的分子通路
@@ -69,7 +69,7 @@ redirect_from:
 * **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈，具备前端（React、TypeScript、Vite、现代响应式 CSS）、桌面（Rust、Tauri）、移动端（鸿蒙、iOS）、后端（Python、FastAPI、Node.js）、数据库（PostgreSQL、SQLite、Vector DB、Redis）及 DevOps（Docker 容器化、Linux 环境运维、Git 与自托管云服务交付）全流程实战经验，精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）构建与自动化交付
 * **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
 * **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付，主要来自星灵（Xingling）游戏项目；三平台小程序开发主要来自 AIlove 项目（微信、支付宝、抖音）
-* **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、基于深度学习的 mxfold 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 Bruker TopSpin、NMR 脉冲序列设计与解析、NMRSIM 仿真验证闭环
+* **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、ViennaRNA 包如 RNAfold、基于深度学习的 mxfold / mxfold2 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 Bruker TopSpin、NMR 脉冲序列设计与解析、NMRSIM 仿真验证闭环
 
 Publications
 ======
@@ -102,7 +102,7 @@ Research Experience
   * Fine-tuning domain LLMs for NMR pulse programs (Qwen3.5-27B, SFT + DPO, 1,800+ curated preference pairs)
   * Developing multi-tier NMR pulse program benchmarks: observable matching + strict statement scoring + simulation coverage, covering 50 files / 2,192 valid statements with bit-level reproducibility
   * Establishing NMRSIM validation loop: evaluating physical equivalence between AI-generated and official Bruker programs across normalized pulse patterns
-  * Constructing NMR knowledge bases and RAG retrieval over 70+ technical manuals
+  * Developed the **NMRagent** agent fusing **llmwiki personal knowledge base, hybrid RAG retrieval (BM25 + vector), and JEV intent recognition** (multimodal JEV model **pplx-decider 27b**) — the agent is multimodal, reflecting a systematic command of diverse AI techniques; built a structured knowledge base over 70+ Bruker/NMR manuals supporting generation and retrieval
   * Structural annotation and parsing of Bruker pulse sequences (phase cycles, multi-channel RF, gradients, shape envelopes)
 * Oct 2021 – May 2022: Intercellular Adhesion Signaling & IP7-RhoGAP Interaction, SUSTech (Advisor: Prof. Feng Rao)
   * Initiated and led a 5-member student research competition team investigating RhoA/ROCK and IP6K2/IP7 pathways in cell adhesion
@@ -143,7 +143,7 @@ Technical Skills
 * **Full-Stack Development & Engineering**: Proficient in modern full-stack engineering across Frontend (React, TypeScript, Vite, Modern CSS), Desktop (Rust, Tauri), Mobile (HarmonyOS, iOS), Backend (Python, FastAPI, Node.js), Data (PostgreSQL, SQLite, Vector DB, Redis), and DevOps (Docker containerization, Linux sysadmin, Git, and self-hosted cloud platform deployment), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
 * **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
 * **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, mainly from the Xingling game project; three-platform mini-program development mainly from the AIlove project (WeChat, Alipay, Douyin)
-* **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, deep-learning-based mxfold, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker TopSpin, NMR pulse sequence design/parsing, and NMRSIM simulation loops
+* **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, ViennaRNA package such as RNAfold, deep-learning-based mxfold / mxfold2, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker TopSpin, NMR pulse sequence design/parsing, and NMRSIM simulation loops
 
 Publications
 ============
