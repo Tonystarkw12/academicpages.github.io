@@ -20,6 +20,8 @@
    - 围绕 9 个代表性测试用例构建多层级评测基准，打通 NMRSIM / 自旋模拟器建立语法与自旋密度矩阵演化闭环检验。
 3. **AI for Science 科研工具链与多智能体生态**:
    - 研发从自然语言需求到 TopSpin 可执行脉冲代码、相循环计算以及多泳道时序可视化的全生命周期科研工具。
+4. **上游社区贡献**:
+   - 向 LLaMA-Factory 提出 DPO 算法优化相关 PR（小显存 8GB+ DPO 训练优化 fork：[LLaMA-Factory-personal](https://github.com/Tonystarkw12/LLaMA-Factory-personal)，含 NMR 训练数据）。
 
 ## 代表性项目与开源工具
 - **NMR Agent (https://nmr.201014.xyz)**: AI 驱动的 NMR 脉冲程序开发全生命周期工具链平台。

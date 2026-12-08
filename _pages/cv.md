@@ -27,6 +27,7 @@ redirect_from:
 ======
 * 2023 – 至今：博士研究生，清华大学（导师：薛毅 教授）
   * 微调 NMR pulse program 生成模型（Qwen3.5-27B，SFT + DPO，自建 1,800+ 偏好对训练数据）
+  * 向 LLaMA-Factory 社区贡献 DPO 算法优化：小显存（8GB+）DPO 训练优化 fork（[LLaMA-Factory-personal](https://github.com/Tonystarkw12/LLaMA-Factory-personal)，含 NMR 脉冲程序训练数据）
   * 构建 NMR pulse program 评测基准：observable 粗匹配 + strict score + coverage/confidence 多级架构，50 文件 / 2,192 条有效语句回归验证，并行化结果逐字节一致
   * 打通 NMRSIM 验证闭环：AI 生成程序与官方程序在规范化 pulse pattern 层面做等价性评测
   * 自研 NMRagent 智能体：融合 **llmwiki 个人知识库、RAG 混合检索（BM25 + 向量）与 JEV 意图识别**（多模态 JEV 模型 **pplx-decider 27b**）等多种 AI 技术，Agent 具备多模态能力，体现对多种 AI 技术的系统性理解；构建 70+ 份 Bruker/NMR 手册结构化知识库支撑生成与检索
@@ -100,6 +101,7 @@ Research Experience
 ===================
 * 2023 – Present: Doctoral Researcher, Tsinghua University (Advisor: Prof. Yi Xue)
   * Fine-tuning domain LLMs for NMR pulse programs (Qwen3.5-27B, SFT + DPO, 1,800+ curated preference pairs)
+  * Contributed DPO algorithm optimization to the LLaMA-Factory community: small-VRAM (8GB+) DPO training optimization fork ([LLaMA-Factory-personal](https://github.com/Tonystarkw12/LLaMA-Factory-personal), including NMR pulse program training data)
   * Developing multi-tier NMR pulse program benchmarks: observable matching + strict statement scoring + simulation coverage, covering 50 files / 2,192 valid statements with bit-level reproducibility
   * Establishing NMRSIM validation loop: evaluating physical equivalence between AI-generated and official Bruker programs across normalized pulse patterns
   * Developed the **NMRagent** agent fusing **llmwiki personal knowledge base, hybrid RAG retrieval (BM25 + vector), and JEV intent recognition** (multimodal JEV model **pplx-decider 27b**) — the agent is multimodal, reflecting a systematic command of diverse AI techniques; built a structured knowledge base over 70+ Bruker/NMR manuals supporting generation and retrieval
