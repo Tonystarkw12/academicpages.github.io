@@ -34,6 +34,8 @@
 - **可解释 RNA 能量模型与核酸设计 ([GitHub](https://github.com/Tonystarkw12/competition))**: 第一届全球大学生生命科学挑战赛优秀奖项目，融合纯 Python Turner 2004 物理引擎与基序级神经网络修正。
 - **mts-langevin-evolve ([GitHub](https://github.com/Tonystarkw12/mts-langevin-evolve) / [技术报告 PDF](https://github.com/Tonystarkw12/mts-langevin-evolve/blob/master/paper/paper.pdf))**: 基于 OpenEvolve 的抗共振多时间步长（MTS）朗之万积分器进化基准与 OpenMM 全原子迁移负结果/方法论案例研究。
 - **nmrlean / nmr-ctp-lean ([GitHub](https://github.com/Tonystarkw12/nmr-ctp-lean))**: NMR 领域的 Lean 4 形式化验证，对常规 1D–3D Bruker 脉冲程序做精确检查与物理评估（相位循环、梯度矩、采集页脚、Hahn/INEPT 理想自旋动力学），输出可证明的精确性质证书。
+- **weknoraopenai ([GitHub](https://github.com/Tonystarkw12/weknoraopenai))**: WeKnora OpenAI Gateway —— 将 WeKnora 智能体暴露为 OpenAI 兼容 API（/v1/models、/v1/chat/completions、SSE 流式、会话管理），方便接入 OpenWebUI 等工具。
+- **pomapython ([GitHub](https://github.com/Tonystarkw12/pomapython))**: POMA Python —— 对经典 POMA 2.0（Product Operator 形式体系，Mathematica 包）的 Python 封装，打包为 Python 包，可通过 CLI 调用 POMA 做 PO 仿真。
 
 ## 荣誉与奖项
 - **第一届全球大学生生命科学挑战赛 优秀奖**（华北赛区·研究生组·赛道二：AI 基因编辑与核酸工具设计，2026 年 9 月）

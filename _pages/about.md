@@ -89,6 +89,8 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [competition](https://github.com/Tonystarkw12/competition)：AI 驱动的可解释 RNA 能量模型与核酸工具设计
 - [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve)（[技术报告 PDF](https://github.com/Tonystarkw12/mts-langevin-evolve/blob/master/paper/paper.pdf)）：基于 OpenEvolve 的抗共振多时间步长（MTS）朗之万积分器进化基准与 OpenMM 全原子迁移负结果/方法论案例研究
 - [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean)：NMR 领域的 Lean 4 形式化验证，对常规 1D–3D Bruker 脉冲程序做精确检查与物理评估（相位循环、梯度矩、采集页脚、Hahn/INEPT 理想自旋动力学），输出可证明的精确性质证书
+- [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai)：WeKnora OpenAI Gateway —— 将 WeKnora 智能体暴露为 OpenAI 兼容 API（`/v1/models`、`/v1/chat/completions`、SSE 流式、会话管理），方便接入 OpenWebUI 等工具
+- [pomapython](https://github.com/Tonystarkw12/pomapython)：POMA Python —— 对经典 POMA 2.0（Product Operator 形式体系，Mathematica 包）的 Python 封装，打包为 Python 包，可通过 CLI 调用 POMA 做 PO 仿真
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython)：Bruker .pp 脉冲程序到 Spinach 仿真，输出 FID 并做时域/频域质量评估
 - [pp2label](https://github.com/Tonystarkw12/pp2label)：脉冲程序标注与微调数据工程
 - pp2po：脉冲程序 Product Operator 形式化仿真与物理语义评分工具
@@ -218,6 +220,8 @@ I actively maintain the following NMR AI, RNA, molecular simulation, and scienti
 - [competition](https://github.com/Tonystarkw12/competition): Interpretable RNA energy model & nucleic acid tool design
 - [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve) ([Technical Report PDF](https://github.com/Tonystarkw12/mts-langevin-evolve/blob/master/paper/paper.pdf)): OpenEvolve benchmark for anti-resonance MTS Langevin integrators and all-atom OpenMM negative-transfer / methodology case study
 - [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean): Lean 4 formal verification for NMR — exact checking and physical assessment of routine 1D–3D Bruker pulse programs (phase cycles, gradient moments, acquisition footers, ideal Hahn/INEPT spin dynamics) with machine-checkable property certificates
+- [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai): WeKnora OpenAI Gateway — exposes WeKnora agents as an OpenAI-compatible API (`/v1/models`, `/v1/chat/completions`, SSE streaming, session management) for easy integration with OpenWebUI and other tools
+- [pomapython](https://github.com/Tonystarkw12/pomapython): POMA Python — Python wrapper for the classic POMA 2.0 (Product Operator Formalism) Mathematica package, packaged as a Python package callable via CLI for PO simulations
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython): Bridges Bruker .pp pulse programs to Spinach simulation, outputting FID with time-/frequency-domain quality assessment
 - [pp2label](https://github.com/Tonystarkw12/pp2label): Pulse program annotation & dataset curation
 - pp2po: Product Operator formalization simulation & physical semantic scoring for pulse programs
