@@ -41,7 +41,8 @@ redirect_from:
   - 链接：[代码仓库](https://github.com/Tonystarkw12/competition) · [赛事官网](https://competition.openlifesci-alliance.org)
 - **南方科技大学 年度优秀学生奖学金**：二等奖（2019 – 2020 学年）、三等奖（2020 – 2021 学年）
 - **南方科技大学 入学优秀新生奖学金**（2019 年 11 月）
-- **Step Thesis 计划入选**：成功申请 Step Thesis 计划，获 1000 元 token 奖金
+- **Step Thesis 计划奖励升级**：成功申请 Step Thesis 计划，初始获 1000 元 token 奖金；两天后额度供应进一步提升至 5000 元（额度中心核验：总额 5000 元，已用 374.8839 元，剩余 4625.1161 元）
+- **Qoder 科研支持计划入选**：申请通过，获 20,000 SOTA 模型积分（限定 Sonus 顶级模型）；需于 2026 年 12 月 15 日前在 Qoder 桌面端权益中心领取，积分有效期至 2026 年 12 月 25 日 23:59
 
 项目
 ----
@@ -91,6 +92,7 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean)：NMR 领域的 Lean 4 形式化验证，对常规 1D–3D Bruker 脉冲程序做精确检查与物理评估（相位循环、梯度矩、采集页脚、Hahn/INEPT 理想自旋动力学），输出可证明的精确性质证书
 - [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai)：WeKnora OpenAI Gateway —— 将 WeKnora 智能体暴露为 OpenAI 兼容 API（`/v1/models`、`/v1/chat/completions`、SSE 流式、会话管理），方便接入 OpenWebUI 等工具
 - [pomapython](https://github.com/Tonystarkw12/pomapython)：POMA Python —— 对经典 POMA 2.0（Product Operator 形式体系，Mathematica 包）的 Python 封装，打包为 Python 包，可通过 CLI 调用 POMA 做 PO 仿真
+- [molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework)：结构生物学与分子动力学课程作业仓库，覆盖 AMBER 体系构建、能量最小化、加热、平衡、生产模拟、轨迹分析、自由能计算与可视化，含 MAD2/KRAS 案例及可复现脚本与报告
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython)：Bruker .pp 脉冲程序到 Spinach 仿真，输出 FID 并做时域/频域质量评估
 - [pp2label](https://github.com/Tonystarkw12/pp2label)：脉冲程序标注与微调数据工程
 - pp2po：脉冲程序 Product Operator 形式化仿真与物理语义评分工具
@@ -172,7 +174,8 @@ Honors & Competitions
   - Links: [Code Repository](https://github.com/Tonystarkw12/competition) · [Official Site](https://competition.openlifesci-alliance.org)
 - **SUSTech Outstanding Student Scholarship**: 2nd Prize (AY 2019–2020), 3rd Prize (AY 2020–2021)
 - **SUSTech Outstanding Freshman Scholarship** (Nov 2019)
-- **Step Thesis Program**: Selected for the Step Thesis program, awarded ¥1000 in token credits
+- **Step Thesis Program Reward Upgrade**: Selected for the Step Thesis program with an initial ¥1000 token award; two days later the quota was increased to ¥5000 (verified via the quota center: total ¥5000, used ¥374.8839, remaining ¥4625.1161)
+- **Qoder Research Support Program**: Application approved, awarded 20,000 SOTA model credits for the top-tier Sonus model; claim via the Qoder desktop benefits center before December 15, 2026, valid through 23:59 on December 25, 2026
 
 Featured Projects
 -----------------
@@ -222,6 +225,7 @@ I actively maintain the following NMR AI, RNA, molecular simulation, and scienti
 - [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean): Lean 4 formal verification for NMR — exact checking and physical assessment of routine 1D–3D Bruker pulse programs (phase cycles, gradient moments, acquisition footers, ideal Hahn/INEPT spin dynamics) with machine-checkable property certificates
 - [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai): WeKnora OpenAI Gateway — exposes WeKnora agents as an OpenAI-compatible API (`/v1/models`, `/v1/chat/completions`, SSE streaming, session management) for easy integration with OpenWebUI and other tools
 - [pomapython](https://github.com/Tonystarkw12/pomapython): POMA Python — Python wrapper for the classic POMA 2.0 (Product Operator Formalism) Mathematica package, packaged as a Python package callable via CLI for PO simulations
+- [molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework): Structural biology and molecular dynamics coursework covering AMBER system building, minimization, heating, equilibration, production MD, trajectory analysis, free-energy calculations, and visualization, with reproducible MAD2/KRAS case scripts and reports
 - [spinachpython](https://github.com/Tonystarkw12/spinachpython): Bridges Bruker .pp pulse programs to Spinach simulation, outputting FID with time-/frequency-domain quality assessment
 - [pp2label](https://github.com/Tonystarkw12/pp2label): Pulse program annotation & dataset curation
 - pp2po: Product Operator formalization simulation & physical semantic scoring for pulse programs
