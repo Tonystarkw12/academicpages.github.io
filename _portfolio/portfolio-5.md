@@ -1,10 +1,16 @@
 ---
-title: '<span class="lang-zh">GraphPulse —— NMR 脉冲序列时序可视化工具</span><span class="lang-en">GraphPulse —— Interactive NMR Pulse Sequence Visualizer</span>'
-excerpt: '<span class="lang-zh">TopSpin 风格的 NMR 脉冲程序交互式可视化查看器：基于 AST 语义解析的多泳道时序渲染与源码事件双向高亮</span><span class="lang-en">TopSpin-inspired interactive visualizer for NMR pulse programs with AST semantic parsing and multi-lane timing diagrams.</span>'
+title: '<span lang="zh-CN" class="lang-zh">GraphPulse —— NMR 脉冲序列时序可视化工具</span><span lang="en" class="lang-en">GraphPulse —— Interactive NMR Pulse Sequence Visualizer</span>'
+title_zh: "GraphPulse：NMR 脉冲序列时序可视化工具"
+title_en: "GraphPulse: Interactive NMR Pulse Sequence Visualizer"
+description_zh: "基于 AST 语义解析的 TopSpin 风格 NMR 脉冲程序可视化工具，支持多泳道时序图与源码事件双向高亮。"
+description_en: "A TopSpin-inspired NMR pulse program visualizer with AST semantic parsing, multi-lane timing diagrams, and synchronized source-code highlighting."
+excerpt: '<span lang="zh-CN" class="lang-zh">TopSpin 风格的 NMR 脉冲程序交互式可视化查看器：基于 AST 语义解析的多泳道时序渲染与源码事件双向高亮</span><span lang="en" class="lang-en">TopSpin-inspired interactive visualizer for NMR pulse programs with AST semantic parsing and multi-lane timing diagrams.</span>'
 collection: portfolio
+track: professional
+modified: 2026-12-10
 ---
 
-**[在线服务：graphpulse.201014.xyz](https://graphpulse.201014.xyz)** · **[GitHub 仓库](https://github.com/Tonystarkw12/graphpulse)**
+**[在线服务：graphpulse.201014.xyz](https://graphpulse.201014.xyz)** · **[项目索引]({{ base_path }}/portfolio/)** · **[GitHub 仓库](https://github.com/Tonystarkw12/graphpulse)**
 
 ### 项目概述
 

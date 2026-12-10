@@ -23,8 +23,10 @@
     var navLang = navigator.language || navigator.userLanguage || '';
     var initialLang = storedLang || (navLang.toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
     document.documentElement.setAttribute('data-lang', initialLang);
+    document.documentElement.setAttribute('lang', initialLang === 'en' ? 'en' : 'zh-CN');
   } catch (e) {
     document.documentElement.setAttribute('data-lang', 'zh');
+    document.documentElement.setAttribute('lang', 'zh-CN');
   }
 </script>
 

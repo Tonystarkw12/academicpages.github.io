@@ -1,13 +1,20 @@
 ---
 permalink: /
-title: '<span class="lang-zh shiny-text">你好，我是周子航 👋</span><span class="lang-en shiny-text">Hello, I am Zihang Zhou 👋</span>'
+title: '<span lang="zh-CN" class="lang-zh shiny-text">你好，我是周子航 👋</span><span lang="en" class="lang-en shiny-text">Hello, I am Zihang Zhou 👋</span>'
+title_zh: "周子航：清华大学 NMR × AI 博士与科研工具开发者"
+title_en: "Zihang Zhou: Tsinghua Ph.D. Student in NMR and AI"
+description_zh: "周子航（Zihang Zhou），清华大学生命科学学院博士研究生，师从薛毅教授，研究方向为 NMR 脉冲程序生成、模型微调、NMRSIM 验证与 AI for Science 科研工具。"
+description_en: "Zihang Zhou is a Ph.D. student at Tsinghua University working on NMR pulse program generation, LLM fine-tuning, NMRSIM validation, and open-source AI for Science tools."
+modified: 2026-12-10
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<div class="lang-zh" markdown="1">
+{% include base_path %}
+
+<div lang="zh-CN" class="lang-zh" markdown="1">
 
 关于我
 ======
@@ -17,6 +24,15 @@ redirect_from:
 我兼具扎实的湿实验（大鼠海马电生理、组蛋白伴侣克隆、重组蛋白表达纯化、ITC 等温滴定量热）与计算生物学/AI 训练功底。现阶段主要工作是微调 NMR pulse program 生成模型，并打通 NMRSIM 模拟器建立严谨的多级 benchmark，闭环评估 AI 生成脉冲程序的物理与语法质量。
 
 我也持续开发面向科学计算与多智能体生态的工程工具链，常用技术涵盖 **Python、全栈开发、Docker、Linux** 与 **Skills / MCP / Plugins** 扩展体系，注重代码质量、可复现性和稳健交付。
+
+科研之外的独立开发、家庭实验室与创作已整理到[个人实验室与创作]({{ base_path }}/lab/)。
+
+## 快速导航
+
+- [学术论文与在研工作]({{ base_path }}/publications/)
+- [科研项目与开源工具]({{ base_path }}/portfolio/)
+- [完整简历]({{ base_path }}/cv/)
+- [研究与工程笔记]({{ base_path }}/year-archive/)
 
 研究方向
 ------
@@ -41,11 +57,12 @@ redirect_from:
   - 链接：[代码仓库](https://github.com/Tonystarkw12/competition) · [赛事官网](https://competition.openlifesci-alliance.org)
 - **南方科技大学 年度优秀学生奖学金**：二等奖（2019 – 2020 学年）、三等奖（2020 – 2021 学年）
 - **南方科技大学 入学优秀新生奖学金**（2019 年 11 月）
-- **Step Thesis 计划奖励升级**：成功申请 Step Thesis 计划，初始获 1000 元 token 奖金；两天后额度供应进一步提升至 5000 元（额度中心核验：总额 5000 元，已用 374.8839 元，剩余 4625.1161 元）
-- **Qoder 科研支持计划入选**：申请通过，获 20,000 SOTA 模型积分（限定 Sonus 顶级模型）；需于 2026 年 12 月 15 日前在 Qoder 桌面端权益中心领取，积分有效期至 2026 年 12 月 25 日 23:59
+- **Step Thesis 计划入选**：获得大模型训练 token 额度支持
+- **Qoder 科研支持计划入选**：获得科研模型积分支持
+- **阿里「百慕大」科研大模型系统**：基于个人项目申请账号成功，获得容器沙箱科研资源（**32 核 AMD EPYC 9T95、64 GB 内存**）及一个辅助科研的主智能体 · [平台](https://platform.bermudascope.ai/)
 
-项目
-----
+科研项目
+--------
 
 ### AI NMR Pulse Sequence 生成
 
@@ -61,7 +78,7 @@ redirect_from:
 
 ### GraphPulse —— NMR 脉冲序列时序图可视化
 
-[graphpulse.201014.xyz](https://graphpulse.201014.xyz) · [GitHub 仓库](https://github.com/Tonystarkw12/graphpulse)
+[graphpulse.201014.xyz](https://graphpulse.201014.xyz) · [项目详情]({{ base_path }}/portfolio/portfolio-5/) · [GitHub 仓库](https://github.com/Tonystarkw12/graphpulse)
 
 TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST 语义解析将 Bruker 脉冲程序渲染为多通道并发泳道，并支持代码语句与时序事件联动高亮。
 
@@ -77,9 +94,9 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 
 使用 OpenEvolve 在含非保守旋度力、非线性状态依赖刚度与防作弊单轨迹 O(N) 闸门的 2D 代理基准上进化抗共振多时间步长（MTS）朗之万积分器，发现了大幅超越经典 r-RESPA 与 Mollified Impulse 的新机制；随后通过 OpenMM `CustomIntegrator` 在全原子丙氨酸二肽（GBn2 与 TIP3P/PME）进行 1:1 迁移验证，揭示了代理基准过拟合的诚实负结果，并测绘出真实全原子 MTS 共振墙（~10 fs ≈ π/ω_OH）。项目已归档为方法论案例研究与 5 页技术报告。
 
-### 开源项目
+### 开源科研工具
 
-我主要维护以下 NMR AI、RNA、分子模拟与 Python 开源项目：
+我主要维护以下 NMR AI、RNA、分子模拟与科学计算开源项目：
 
 - [GraphPulse](https://github.com/Tonystarkw12/graphpulse)（[在线服务](https://graphpulse.201014.xyz)）：TopSpin 风格的 NMR 脉冲序列时序图交互式可视化工具
 - [NMRagent](https://github.com/Tonystarkw12/NMRagent)（[在线服务](https://nmragent.201014.xyz)）：面向 NMR 研究者的 AI Agent 智能助手
@@ -99,13 +116,12 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY)：Bruker 脉冲程序验证器，将 AST/timeline 解释为 SLEEPY 自旋动力学演化
 - [prodopy-wt](https://github.com/Tonystarkw12/prodopy-wt)：Python 科学工程工具
 
-### 其他作品
+### 开发者工具
 
 - [ccse](https://ccswitch.201014.xyz/)（[GitHub 仓库](https://github.com/Tonystarkw12/cc-switch-enhanced)）：Claude Code Switch Enhanced 增强切换工具与服务
-- [星灵小说站](https://xingling.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/xingling)）：展示长篇小说《星灵一》与相关创作的个人站点
-- [AI 情侣匹配](https://ailove.201014.xyz)（[GitHub 仓库](https://github.com/Tonystarkw12/AIlove)）：个人开发的 AI 匹配应用，提供微信、支付宝、抖音三平台小程序客户端
-- **游戏 Demo**：独立开发的 GalGame 剧情体验 + 卡牌战斗游戏 Demo，已实现联机与手柄支持，并配有鸿蒙、iOS、Android 客户端
-- [长篇小说《星灵一》](https://fanqienovel.com/page/7513553317675420734?enter_from=search)：围绕“人为什么活着”展开的科幻小说；累计写作约 57 万字
+- [LLaMA-Factory-personal](https://github.com/Tonystarkw12/LLaMA-Factory-personal)：小显存（8GB+）DPO 训练优化 fork，含 NMR 脉冲程序训练数据
+
+更多独立应用、游戏与创作见[个人实验室与创作]({{ base_path }}/lab/)。
 
 技能
 ----
@@ -115,31 +131,27 @@ TopSpin 风格的现代交互式 NMR 脉冲程序可视化查看器，基于 AST
 - **AI Agent 与 RAG 智能体技术**：熟练掌握 **LangChain、LangGraph、RAG（检索增强生成）** 等 Agent 架构与多 Agent 协同流，精通工具调用（Tool Use）与科学知识库检索
 - **AI 本地化部署与工作流平台**：熟悉 Ollama、vLLM、sglang、strata 引擎等 AI 本地化部署推理软件；熟悉 Dify、n8n 等工作流软件与 ComfyUI 图像/视频生成、personal agents 软件
 - **Agent 生态与工具链适配 (Skills / CLI / MCP / Plugins)**：精通 Skills、CLI 工具链、MCP（Model Context Protocol）协议与 Plugins 插件生态扩展；具备针对 **Claude Code、OpenClaw、Pi、DSH、Codex** 等多 Agent 平台与客户端的深度生态适配、跨智能体协议打通与工具集成能力
-- **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，桌面 Rust / Tauri，移动端 鸿蒙 / iOS，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis，DevOps Docker / Linux / Git 及自托管服务高可用运维），精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）的构建与自动化交付
+- **社交平台 Agent 接入与多智能体协作**：能够通过 Agent 将大模型能力接入 **微信、QQ、飞书、钉钉、小红书** 等社交平台；熟悉 **AstrBot** 等 Agent 机器人部署；熟练掌握 **Orca、Multica** 等多智能体协作软件
+- **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈（前端 React / TypeScript / Modern CSS，桌面 Rust / Tauri，移动端 鸿蒙 / iOS，后端 Python / FastAPI / Node.js，数据库 PostgreSQL / SQLite / Vector DB / Redis / Elasticsearch / Neo4j，DevOps Docker / Linux / Git 及自托管服务高可用运维），精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）的构建与自动化交付
 - **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）的构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
-- **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付，主要来自星灵（Xingling）游戏项目；微信、支付宝、抖音三平台小程序开发主要来自 AIlove 项目
+- **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付；具备微信、支付宝、抖音三平台小程序的独立开发与部署经验
 - **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、ViennaRNA 包如 RNAfold、基于深度学习的 mxfold / mxfold2 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 NMR pulse program 脉冲序列设计、解析与 NMRSIM 模拟验证闭环
-
-兴趣
-----
-
-工作之外，我热爱科幻小说创作（曾创作短篇科幻《The last stand》与约 57 万字硬科幻长篇《星灵一》）、钢琴与游泳。影音上是重度科幻/机甲爱好者：《星球大战》系列、《攻壳机动队》《新世纪福音战士》《爱，死亡和机器人》《黑客帝国》，漫威宇宙几乎全看，动画追番清单也很长（《JOJO 的奇妙冒险》《咒术回战》《间谍过家家》《Re:0》等）。游戏偏爱高操作战斗与电影化叙事，《艾尔登法环》《赛博朋克 2077》都通关得很投入。歌单常驻 Starset 和泽野弘之。
 
 联系我
 ------
 
-全网统一网名：**星灵技术**
-
 - 📧 [zhou-zh23@mails.tsinghua.edu.cn](mailto:zhou-zh23@mails.tsinghua.edu.cn)
 - 💻 [GitHub](https://github.com/Tonystarkw12) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12)
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ)
-- 📺 [Bilibili](https://space.bilibili.com/492814737)
-- 📘 知乎 / 微信公众号 / 抖音：**星灵技术** · 小红书：**星灵技术**（小红书号 325353692） · [知识星球](https://wx.zsxq.com/group/15554511181282)
-- 🤝 商务合作请加 QQ：1756212064 · 项目合作请加微信：Atoniatonystark
+- 🔬 [大衍 AI4S 社区](https://science.tencent.com/dayanAI4S/person/bc6fab896b191f4300b37ed043d36b34/)
+- ⚛️ [波尔 Bohrium](https://www.bohrium.com/user/zihang)
+- 🧠 [智源社区 BAAI Hub](https://hub.baai.ac.cn/users/122492)
+
+科研之外的爱好、自媒体与合作方式见[个人实验室与创作]({{ base_path }}/lab/)。
 
 </div>
 
-<div class="lang-en" markdown="1">
+<div lang="en" class="lang-en" markdown="1">
 
 About Me
 ========
@@ -149,6 +161,8 @@ I am currently a **Ph.D. student in the School of Life Sciences at Tsinghua Univ
 I bridge solid wet-lab experimental training (electrophysiology, molecular cloning, recombinant protein expression/purification, and ITC) with deep computational biology and AI alignment methods. Currently, my primary work revolves around fine-tuning domain-specific LLMs for NMR pulse program generation and establishing rigorous multi-tier benchmarks (integrated with NMRSIM simulation) to quantitatively evaluate AI-generated pulse sequences.
 
 I also continuously engineer AI-assisted scientific tools and multi-agent developer workflows with a technical stack centered around **Python, Full-Stack, Docker, Linux**, and **Skills / MCP / Plugins** ecosystem development, prioritizing code quality, reproducibility, and robust delivery.
+
+Independent development, home-lab experiments, and creative work outside research are collected in [Personal Lab & Creative Work]({{ base_path }}/lab/).
 
 Research Interests
 ------------------
@@ -174,10 +188,11 @@ Honors & Competitions
   - Links: [Code Repository](https://github.com/Tonystarkw12/competition) · [Official Site](https://competition.openlifesci-alliance.org)
 - **SUSTech Outstanding Student Scholarship**: 2nd Prize (AY 2019–2020), 3rd Prize (AY 2020–2021)
 - **SUSTech Outstanding Freshman Scholarship** (Nov 2019)
-- **Step Thesis Program Reward Upgrade**: Selected for the Step Thesis program with an initial ¥1000 token award; two days later the quota was increased to ¥5000 (verified via the quota center: total ¥5000, used ¥374.8839, remaining ¥4625.1161)
-- **Qoder Research Support Program**: Application approved, awarded 20,000 SOTA model credits for the top-tier Sonus model; claim via the Qoder desktop benefits center before December 15, 2026, valid through 23:59 on December 25, 2026
+- **Step Thesis Program**: Selected for LLM training token support
+- **Qoder Research Support Program**: Selected for research model credits
+- **Alibaba “Bermuda” (百慕大) Research LLM System**: Successfully obtained an account through my projects, including a container sandbox (**32-core AMD EPYC 9T95, 64 GB RAM**) and a primary research agent · [Platform](https://platform.bermudascope.ai/)
 
-Featured Projects
+Research Projects
 -----------------
 
 ### AI NMR Pulse Sequence Generation
@@ -202,7 +217,7 @@ A TopSpin-inspired modern interactive viewer for NMR pulse programs. Powered by 
 
 [GitHub Repository](https://github.com/Tonystarkw12/competition) · [Official Site](https://competition.openlifesci-alliance.org)
 
-Award-winning project from the 1st Global College Students Life Science Challenge (Team: Jianning Kang, Zihang Zhou, Yaxuan Yuan, Yu Shi). Constructs an interpretable RNA energy framework using nearest-neighbor motif residual learning and physical duplex modeling for high-precision free energy computation and dynamic conformation switching.
+Award-winning project from the 1st Global College Students Life Science Challenge (Team: Jianning Kang, Zihang Zhou, Yaxuan Yuan, Yu Shi). Constructs an interpretable RNA energy framework using nearest-neighbor motif residual learning and physical duplex modeling for high-precision free-energy computation and dynamic conformation switching.
 
 ### AI-Evolved MTS Langevin Integrators & All-Atom OpenMM Transfer Study (Technical Report)
 
@@ -210,7 +225,7 @@ Award-winning project from the 1st Global College Students Life Science Challeng
 
 Evolved anti-resonance multiple-time-step (MTS) Langevin integrators with OpenEvolve on a physically rigorous 2D surrogate featuring non-conservative curl forcing, nonlinear state-dependent stiffness, and strict single-trajectory O(N) anti-cheat gates, outperforming classic r-RESPA and Mollified Impulse. A 1:1 transfer into OpenMM `CustomIntegrator` on all-atom alanine dipeptide (GBn2 and TIP3P/PME) yielded an honest negative result exposing surrogate overfitting and mapped the real all-atom MTS resonance wall (~10 fs ≈ π/ω_OH). Archived as a methodology case study with a 5-page technical report.
 
-### Open Source Projects
+### Open-Source Research Tools
 
 I actively maintain the following NMR AI, RNA, molecular simulation, and scientific software repositories:
 
@@ -232,13 +247,12 @@ I actively maintain the following NMR AI, RNA, molecular simulation, and scienti
 - [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY): Bruker pulse program validator interpreting AST/timeline as SLEEPY spin-dynamics evolution
 - [prodopy-wt](https://github.com/Tonystarkw12/prodopy-wt): Scientific Python engineering utilities
 
-### Other Creative Works
+### Developer Tools
 
 - [ccse](https://ccswitch.201014.xyz/) ([GitHub](https://github.com/Tonystarkw12/cc-switch-enhanced)): Claude Code Switch Enhanced configuration manager & live service
-- [Xingling Novel Portal](https://xingling.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/xingling)): Personal website showcasing the sci-fi novel *Xingling I* and related creations
-- [AI Match](https://ailove.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/AIlove)): An AI matching application with mini-program clients for WeChat, Alipay, and Douyin
-- **Game Demo**: An independently developed GalGame-style narrative experience with card-based combat, supporting online multiplayer and gamepad input, with HarmonyOS, iOS, and Android clients
-- [Sci-Fi Novel *Xingling I*](https://fanqienovel.com/page/7513553317675420734?enter_from=search): Long-form hard sci-fi exploring "why humanity lives" (~570k words written)
+- [LLaMA-Factory-personal](https://github.com/Tonystarkw12/LLaMA-Factory-personal): Small-VRAM (8GB+) DPO optimization fork with NMR pulse program training data
+
+More independent apps, games, and creative work are collected in [Personal Lab & Creative Work]({{ base_path }}/lab/).
 
 Technical Skills
 ----------------
@@ -248,26 +262,32 @@ Technical Skills
 - **AI Agents & RAG Frameworks**: Proficient in **LangChain, LangGraph, RAG (Retrieval-Augmented Generation)**, multi-agent workflows, autonomous tool calling (Tool Use), and scientific knowledge base construction
 - **AI Local Deployment & Workflow Platforms**: Familiar with AI local deployment inference software such as Ollama, vLLM, sglang, and the Strata engine; familiar with workflow software such as Dify and n8n, ComfyUI image/video generation, and personal agents software
 - **Agent Ecosystem & Toolchain Adaptation (Skills / CLI / MCP / Plugins)**: Expert in designing and developing Skills, CLI toolchains, MCP (Model Context Protocol), and Plugins; specialized in deep multi-agent ecosystem adaptation across **Claude Code, OpenClaw, Pi, DSH, Codex**, etc.
-- **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Desktop: Rust / Tauri; Mobile: HarmonyOS / iOS; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis; DevOps: Docker / Linux / Git and self-hosted cloud platform management), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
+- **Social Platform Agent Integration & Multi-Agent Collaboration**: Connect LLM capabilities to social platforms including **WeChat, QQ, Feishu, DingTalk, and Xiaohongshu (RED)** through Agents; deploy Agent bots using **AstrBot**; proficient in multi-agent collaboration software such as **Orca** and **Multica**
+- **Full-Stack Development & Engineering**: Proficient in modern full-stack development (Frontend: React / TypeScript / Modern CSS; Desktop: Rust / Tauri; Mobile: HarmonyOS / iOS; Backend: Python / FastAPI / Node.js; Data: PostgreSQL / SQLite / Vector DB / Redis / Elasticsearch / Neo4j; DevOps: Docker / Linux / Git and self-hosted cloud platform management), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
 - **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
-- **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, mainly from the Xingling game project; WeChat, Alipay, and Douyin mini-program development mainly from the AIlove project
+- **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, with independent development and deployment experience across WeChat, Alipay, and Douyin mini-programs
 - **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, ViennaRNA package such as RNAfold, deep-learning-based mxfold / mxfold2, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker NMR pulse sequence design, parsing, and NMRSIM validation loops
-
-Personal Interests
-------------------
-
-Outside research and engineering, I enjoy writing science fiction (including the earlier sci-fi short *The last stand* and the ongoing ~570k-word novel *Xingling I*), playing the piano, and swimming. I am a dedicated sci-fi and mecha enthusiast (*Star Wars*, *Ghost in the Shell*, *Evangelion*, *Love, Death & Robots*, *The Matrix*, Marvel Universe, *Jujutsu Kaisen*, *Spy × Family*, *Re:Zero*). In gaming, I gravitate toward combat mechanics and cinematic storytelling (*Elden Ring*, *Cyberpunk 2077*). My playlists feature Starset and Hiroyuki Sawano.
 
 Contact Me
 ----------
 
-Online alias across all platforms: **星灵技术** (Xingling Tech)
-
 - 📧 [zhou-zh23@mails.tsinghua.edu.cn](mailto:zhou-zh23@mails.tsinghua.edu.cn)
 - 💻 [GitHub](https://github.com/Tonystarkw12) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12)
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ)
-- 📺 [Bilibili](https://space.bilibili.com/492814737)
-- 📘 Zhihu / WeChat Official Account / Douyin: **星灵技术** (Xingling Tech) · Xiaohongshu (RED): **星灵技术** (ID 325353692) · [Knowledge Planet (知识星球)](https://wx.zsxq.com/group/15554511181282)
-- 🤝 Business cooperation via QQ: 1756212064 · Project partnership via WeChat: Atoniatonystark
+- 🔬 [Dayan AI4S Community](https://science.tencent.com/dayanAI4S/person/bc6fab896b191f4300b37ed043d36b34/)
+- ⚛️ [Bohrium](https://www.bohrium.com/user/zihang)
+- 🧠 [BAAI Hub](https://hub.baai.ac.cn/users/122492)
 
+For hobbies, social channels, and collaboration outside research, see [Personal Lab & Creative Work]({{ base_path }}/lab/).
+
+</div>
+
+<div class="tokens-ci-card">
+  <p class="page__meta">
+    <strong lang="zh-CN" class="lang-zh">开发者社区</strong><strong lang="en" class="lang-en">Developer Community</strong> ·
+    <span lang="zh-CN" class="lang-zh">tokens.ci 全球前 100（2026 年 12 月第 75 名）</span><span lang="en" class="lang-en">tokens.ci Global Top 100 (#75, December 2026)</span>
+  </p>
+  <a href="https://tokens.ci/u/Tonystarkw12" title="tokens.ci profile stats and ranking">
+    <img alt="Tokens Stats for @Tonystarkw12" src="https://tokens.ci/api/embed/Tonystarkw12/svg?tokens=compact&cost=compact" loading="lazy" />
+  </a>
 </div>

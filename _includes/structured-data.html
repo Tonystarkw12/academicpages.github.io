@@ -1,0 +1,130 @@
+{% include base_path %}
+{% assign site_origin = site.url | append: site.baseurl %}
+{% assign canonical_url = site_origin | append: page.url | replace: "index.html", "" %}
+{% assign person_id = site_origin | append: "/#person" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": {{ site.author.name_en | jsonify }},
+      "url": {{ site_origin | append: "/" | jsonify }},
+      "jobTitle": {{ site.author.bio | jsonify }},
+      "email": {{ site.author.email | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": {{ site.author.location_en | jsonify }},
+        "addressCountry": "CN"
+      },
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": {{ site.author.employer_en | jsonify }},
+        "alternateName": {{ site.author.employer | jsonify }},
+        "department": "School of Life Sciences",
+        "subOrganization": {
+          "@type": "ResearchOrganization",
+          "name": {{ site.author.lab_en | jsonify }},
+          "alternateName": {{ site.author.lab | jsonify }},
+          "url": {{ site.author.lab_uri | jsonify }}
+        }
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Southern University of Science and Technology",
+        "alternateName": "南方科技大学"
+      },
+      "sameAs": [
+        {{ site.author.github | prepend: "https://github.com/" | jsonify }},
+        {{ site.author.googlescholar | jsonify }},
+        {{ site.author.modelscope | prepend: "https://modelscope.cn/profile/" | jsonify }},
+        {{ site.author.huggingface | prepend: "https://huggingface.co/" | jsonify }},
+        {{ site.author.bohrium | jsonify }},
+        {{ site.author.baai | jsonify }},
+        {{ site.author.dayanai4s | jsonify }},
+        {{ site.author.cnb | prepend: "https://cnb.cool/" | jsonify }}
+      ],
+      "knowsAbout": [
+        "Nuclear Magnetic Resonance",
+        "NMR pulse program generation",
+        "Spin dynamics simulation",
+        "AI for Science",
+        "Large language model fine-tuning",
+        "Direct preference optimization",
+        "Scientific benchmark design",
+        "核磁共振",
+        "脉冲程序生成",
+        "自旋动力学模拟"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ site_origin | append: "/#website" | jsonify }},
+      "url": {{ site_origin | append: "/" | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "inLanguage": ["zh-CN", "en"],
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    }
+    {% if page.url == "/" %},
+    {
+      "@type": "ProfilePage",
+      "@id": {{ site_origin | append: "/#profilepage" | jsonify }},
+      "url": {{ site_origin | append: "/" | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "mainEntity": { "@id": {{ person_id | jsonify }} }
+    }
+    {% elsif page.collection == "publications" %},
+    {
+      "@type": "ScholarlyArticle",
+      "@id": {{ canonical_url | append: "#article" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "headline": {{ page.title_zh | default: page.title | jsonify }},
+      "description": {{ page.description_zh | default: page.excerpt | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} },
+      {% if page.in_preparation %}
+      "creativeWorkStatus": "In preparation",
+      "version": "In preparation; no citable version available"
+      {% else %}
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }}
+      {% endif %}
+    }
+    {% elsif page.collection == "portfolio" %}
+    ,
+    {
+      "@type": {% if page.title contains "创作" or page.title contains "Creative" %}"CreativeWork"{% else %}"SoftwareSourceCode"{% endif %},
+      "@id": {{ canonical_url | append: "#project" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page.title_zh | default: page.title | jsonify }},
+      "description": {{ page.description_zh | default: page.excerpt | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} }
+      {% if page.modified %},
+      "dateModified": {{ page.modified | date_to_xmlschema | jsonify }}
+      {% endif %}
+    }
+    {% elsif page.layout == "archive" %},
+    {
+      "@type": "CollectionPage",
+      "@id": {{ canonical_url | append: "#collection" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page.title_zh | default: page.title | jsonify }},
+      "inLanguage": "zh-CN",
+      "isPartOf": { "@id": {{ site_origin | append: "/#website" | jsonify }} }
+    }
+    {% else %},
+    {
+      "@type": "WebPage",
+      "@id": {{ canonical_url | append: "#webpage" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page.title_zh | default: page.title | jsonify }},
+      {% if page.description_zh or page.description %}
+      "description": {{ page.description_zh | default: page.description | jsonify }},
+      {% endif %}
+      "isPartOf": { "@id": {{ site_origin | append: "/#website" | jsonify }} }
+    }
+    {% endif %}
+  ]
+}
+</script>

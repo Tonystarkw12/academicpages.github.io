@@ -3,9 +3,6 @@
 # Changing the order here will adjust the order and you can also add additional
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
 
 main:
   - title: "首页"
@@ -18,14 +15,14 @@ main:
     title_en: "Publications"
     url: /publications/
 
-  - title: "项目"
-    title_zh: "项目"
+  - title: "科研项目"
+    title_zh: "科研项目"
     title_en: "Projects"
     url: /portfolio/
 
-  - title: "博客"
-    title_zh: "博客"
-    title_en: "Blog"
+  - title: "研究笔记"
+    title_zh: "研究笔记"
+    title_en: "Notes"
     url: /year-archive/
 
   - title: "简历"

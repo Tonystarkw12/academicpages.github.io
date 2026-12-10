@@ -1,10 +1,16 @@
 ---
 title: "NMR 脉冲程序生成模型与评测基准（撰写中）"
+title_zh: "NMR 脉冲程序生成模型与评测基准（撰写中）"
+title_en: "NMR Pulse Program Generation Models and Benchmarks (In Preparation)"
+description_zh: "面向 Bruker 脉冲程序的 LLM 生成与多级评测：SFT+DPO 领域微调、observable/strict/coverage 三级 benchmark 与 NMRSIM 验证闭环。"
+description_en: "LLM generation and multi-level evaluation for Bruker pulse programs, including SFT+DPO fine-tuning, observable/strict/coverage benchmarks, and NMRSIM validation. This work is in preparation with no citable version."
 collection: publications
+in_preparation: true
 category: manuscripts
 permalink: /publication/2025-nmr-pulse-generation-benchmark
 excerpt: '面向 Bruker 脉冲程序的 LLM 生成与多级评测：SFT+DPO 领域微调、observable/strict/coverage 三级 benchmark 与 NMRSIM 验证闭环'
 date: 2025-06-08
+modified: 2026-12-10
 venue: '在研工作（Preprint 准备中）'
 paperurl: ''
 citation: '周子航. (在研). NMR 脉冲程序生成模型与评测基准.'

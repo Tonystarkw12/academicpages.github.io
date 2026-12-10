@@ -1,7 +1,20 @@
 User-agent: *
 Allow: /
 
-# AI Crawlers & LLM Search Agents
+# Search engine crawlers
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+# AI crawlers and answer engines
 User-agent: GPTBot
 Allow: /
 
@@ -20,5 +33,20 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
+User-agent: Bytespider
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: MoonshotBot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: TongyiBot
+Allow: /
+
 Sitemap: https://zihang.201014.xyz/sitemap.xml
-llms.txt: https://zihang.201014.xyz/llms.txt
+# Optional machine-readable profile summary: https://zihang.201014.xyz/llms.txt

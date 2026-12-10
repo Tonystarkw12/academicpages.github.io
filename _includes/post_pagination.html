@@ -1,14 +1,32 @@
 {% include base_path %}
 
-{% if page.previous or page.next %}
+{% assign current_track = page.track | default: 'professional' %}
+{% assign newer_post = nil %}
+{% assign older_post = nil %}
+{% assign seen_current = false %}
+
+{% for post in site.posts %}
+  {% assign post_track = post.track | default: 'professional' %}
+  {% if post.url == page.url %}
+    {% assign seen_current = true %}
+  {% elsif seen_current == false %}
+    {% if post_track == current_track and newer_post == nil %}
+      {% assign newer_post = post %}
+    {% endif %}
+  {% elsif post_track == current_track and older_post == nil %}
+    {% assign older_post = post %}
+  {% endif %}
+{% endfor %}
+
+{% if newer_post or older_post %}
   <nav class="pagination">
-    {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+    {% if older_post %}
+      <a href="{{ base_path }}{{ older_post.url }}" class="pagination--pager" title="{{ older_post.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% endif %}
-    {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+    {% if newer_post %}
+      <a href="{{ base_path }}{{ newer_post.url }}" class="pagination--pager" title="{{ newer_post.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}

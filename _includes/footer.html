@@ -4,8 +4,8 @@
 <div class="page__footer-follow">
   <ul class="social-icons">
     <li>
-      <strong class="lang-zh">{{ site.data.ui-text["zh-CN"].follow_label | default: "关注：" }}</strong>
-      <strong class="lang-en">{{ site.data.ui-text["en"].follow_label | default: "Follow:" }}</strong>
+      <strong lang="zh-CN" class="lang-zh">{{ site.data.ui-text["zh-CN"].follow_label | default: "关注：" }}</strong>
+      <strong lang="en" class="lang-en">{{ site.data.ui-text["en"].follow_label | default: "Follow:" }}</strong>
     </li>
     {% if site.author.github %}
       <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
@@ -13,6 +13,13 @@
     {% if site.author.bitbucket %}
       <li><a href="https://bitbucket.org/{{ site.author.bitbucket }}"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
     {% endif %}
+    <li>
+      <a href="{{ base_path }}/lab/">
+        <i class="fa-solid fa-flask" aria-hidden="true"></i>
+        <span lang="zh-CN" class="lang-zh">个人实验室与创作</span>
+        <span lang="en" class="lang-en">Personal Lab & Creative Work</span>
+      </a>
+    </li>
     {% if site.atom_feed.hide != true %}
     <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].feed_label | default: "Feed" }}</a></li>
     {% endif %}
@@ -21,8 +28,8 @@
 {% endif %}
 
 <div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} <span class="lang-zh">{{ site.author.name }}</span><span class="lang-en">{{ site.author.name_en | default: site.author.name }}</span>.
-  <span class="lang-zh">基于 <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a> 构建</span>
-  <span class="lang-en">Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></span>.<br />
-  <span class="lang-zh">网站最近更新于</span><span class="lang-en">Last updated:</span> {{ "now" | date: '%Y-%m-%d' }}
+  &copy; {{ site.time | date: '%Y' }} <span lang="zh-CN" class="lang-zh">{{ site.author.name }}</span><span lang="en" class="lang-en">{{ site.author.name_en | default: site.author.name }}</span>.
+  <span lang="zh-CN" class="lang-zh">基于 <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a> 构建</span>
+  <span lang="en" class="lang-en">Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></span>.<br />
+  <span lang="zh-CN" class="lang-zh">内容最近更新于</span><span lang="en" class="lang-en">Content last updated:</span> {{ site.last_content_update | default: "2026-12-10" }}
 </div>

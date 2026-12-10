@@ -1,7 +1,13 @@
 ---
-title: '<span class="lang-zh">AI 驱动的可解释 RNA 能量模型与核酸工具设计</span><span class="lang-en">AI-Driven Interpretable RNA Energy Model</span>'
-excerpt: '<span class="lang-zh">第一届全球大学生生命科学挑战赛优秀奖：融合经典 Turner 2004 热力学模型与深度学习修正的 RNA 自由能计算与动态构象设计框架</span><span class="lang-en">1st Global Life Science Challenge Excellence Award: Interpretable RNA energy model combining Turner 2004 with deep learning.</span>'
+title: '<span lang="zh-CN" class="lang-zh">AI 驱动的可解释 RNA 能量模型与核酸工具设计</span><span lang="en" class="lang-en">AI-Driven Interpretable RNA Energy Model</span>'
+title_zh: "AI 驱动的可解释 RNA 能量模型与核酸工具设计"
+title_en: "AI-Driven Interpretable RNA Energy Model for Nucleic Acid Design"
+description_zh: "融合 Turner 2004 热力学模型与深度学习修正的 RNA 自由能计算和构象设计框架，获第一届全球大学生生命科学挑战赛优秀奖。"
+description_en: "An interpretable RNA free-energy and conformational-design framework combining the Turner 2004 model with deep learning, recognized at the 1st Global Life Science Challenge."
+excerpt: '<span lang="zh-CN" class="lang-zh">第一届全球大学生生命科学挑战赛优秀奖：融合经典 Turner 2004 热力学模型与深度学习修正的 RNA 自由能计算与动态构象设计框架</span><span lang="en" class="lang-en">1st Global Life Science Challenge Excellence Award: Interpretable RNA energy model combining Turner 2004 with deep learning.</span>'
 collection: portfolio
+track: professional
+modified: 2026-12-10
 ---
 
 **[GitHub 仓库](https://github.com/Tonystarkw12/competition)** · **[赛事官网](https://competition.openlifesci-alliance.org)**

@@ -1,15 +1,25 @@
 ---
 sitemap: true
 layout: archive
-title: '<span class="lang-zh">项目作品</span><span class="lang-en">Projects & Portfolio</span>'
+title: '<span lang="zh-CN" class="lang-zh">项目作品</span><span lang="en" class="lang-en">Projects & Portfolio</span>'
+title_zh: "周子航的 NMR AI 与科学计算开源项目"
+title_en: "NMR AI and Scientific Computing Projects by Zihang Zhou"
+description_zh: "周子航开发的 NMR 脉冲程序生成、GraphPulse 可视化、RNA 能量模型与科学计算工具项目。"
+description_en: "Open-source NMR pulse program generation, GraphPulse visualization, RNA energy modeling, and scientific computing tools by Zihang Zhou."
+modified: 2026-12-10
 permalink: /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
+<p class="page__meta">
+  <span lang="zh-CN" class="lang-zh">这里展示科研与专业工程项目。独立应用、游戏与创作统一收录于</span><span lang="en" class="lang-en">Research and professional engineering projects are shown here. Independent apps, games, and creative work are collected in</span>
+  <a href="{{ base_path }}/lab/"><span lang="zh-CN" class="lang-zh">个人实验室与创作</span><span lang="en" class="lang-en">Personal Lab & Creative Work</span></a><span lang="zh-CN" class="lang-zh">。</span><span lang="en" class="lang-en">.</span>
+</p>
 
 {% for post in site.portfolio %}
+  {% if post.track == 'personal' %}{% continue %}{% endif %}
   {% include archive-single.html %}
 {% endfor %}
 

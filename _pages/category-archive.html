@@ -6,12 +6,24 @@ author_profile: true
 ---
 
 {% include base_path %}
-{% include group-by-array collection=site.posts field="categories" %}
+<p class="page__meta">
+  <span class="lang-zh">这里仅展示科研与工程笔记。私人实验室文章请前往</span><span class="lang-en">Only research and engineering notes are listed here. For personal-lab posts, visit</span>
+  <a href="{{ base_path }}/lab/"><span class="lang-zh">个人实验室与创作</span><span class="lang-en">Personal Lab & Creative Work</span></a><span class="lang-zh">。</span><span class="lang-en">.</span>
+</p>
+{% assign professional_posts = site.posts | where: "track", "professional" %}
+{% include group-by-array collection=professional_posts field="categories" %}
 
 {% for category in group_names %}
   {% assign posts = group_items[forloop.index0] %}
+  {% assign personal_count = 0 %}
+  {% for post in posts %}
+    {% if post.track == 'personal' %}{% assign personal_count = personal_count | plus: 1 %}{% endif %}
+  {% endfor %}
+  {% unless personal_count == posts.size %}
   <h2 id="{{ category | slugify }}" class="archive__subtitle">{{ category }}</h2>
   {% for post in posts %}
+    {% if post.track == 'personal' %}{% continue %}{% endif %}
     {% include archive-single.html %}
   {% endfor %}
+  {% endunless %}
 {% endfor %}

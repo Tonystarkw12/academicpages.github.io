@@ -2,6 +2,11 @@
 sitemap: true
 layout: archive
 title: "CV"
+title_zh: "周子航的完整简历：教育、科研与开源工作"
+title_en: "Curriculum Vitae of Zihang Zhou"
+description_zh: "周子航的教育经历、科研经历、NMR 与人工智能研究、开源项目与学术技能。"
+description_en: "Education, research experience, NMR and AI work, open-source projects, and technical skills of Zihang Zhou."
+modified: 2026-12-10
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -46,8 +51,8 @@ redirect_from:
 
 开源与工程
 ======
-* 维护开源项目：[ccse](https://github.com/Tonystarkw12/cc-switch-enhanced)（Claude Code Switch Enhanced）、[GraphPulse](https://github.com/Tonystarkw12/graphpulse)（脉冲序列时序图可视化）、[NMRagent](https://github.com/Tonystarkw12/NMRagent)（NMR 智能 Agent）、[evalpulse](https://github.com/Tonystarkw12/evalpulseprogram)（脉冲程序评测基准）、[pp2ast](https://github.com/Tonystarkw12/pp2ast)（脉冲程序 AST 语法解析器）、[nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain)（脉冲程序 LLM 后训练套件）、[topspincli](https://github.com/Tonystarkw12/topspincli)（TopSpin 命令行：数据集检查/NMRSIM 仿真/FID 处理/导出/基准评分）、[competition](https://github.com/Tonystarkw12/competition)（可解释 RNA 能量模型）、[mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve)（OpenEvolve 抗共振 MTS 朗之万积分器进化与 OpenMM 全原子迁移案例研究，附技术报告）、[nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean)（NMR 领域的 Lean 4 形式化验证：相位循环/梯度矩/采集页脚等精确性质检查与证明）、[weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai)（WeKnora 智能体转 OpenAI 兼容 API 网关：/v1/models、/v1/chat/completions、SSE 流式、会话管理）、[pomapython](https://github.com/Tonystarkw12/pomapython)（POMA 2.0 Product Operator 形式体系的 Python 封装包，CLI 调用做 PO 仿真）、[molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework)（AMBER 分子动力学课程作业：MAD2/KRAS 模拟、轨迹分析与自由能计算）、[xingling](https://github.com/Tonystarkw12/xingling)（星灵小说站）、[AIlove](https://github.com/Tonystarkw12/AIlove)（AI 情侣匹配，含微信/支付宝/抖音三平台小程序）、游戏 Demo（Galgame 剧情体验 + 卡牌战斗，支持联机与手柄，配有鸿蒙/iOS 客户端）、[spinachpython](https://github.com/Tonystarkw12/spinachpython)（.pp→Spinach 仿真/FID 质量评估）、[pp2label](https://github.com/Tonystarkw12/pp2label)、pp2po（脉冲程序 Product Operator 仿真/物理语义评分）、[pp2sleepy](https://github.com/Tonystarkw12/SLEEPY)（脉冲程序验证：AST/timeline→SLEEPY 自旋动力学）、prodopy-wt
-* 独立开发并部署多个科研与创作服务：[NMR Pulse Program AI 生成平台](https://nmr.201014.xyz)、[ccse 在线服务](https://ccswitch.201014.xyz/)、[NMRagent 智能助手](https://nmragent.201014.xyz)、[GraphPulse 脉冲序列可视化器](https://graphpulse.201014.xyz)、[星灵小说站](https://xingling.201014.xyz)、[AI 情侣匹配](https://ailove.201014.xyz) 及配套自托管服务
+* 维护开源项目：[ccse](https://github.com/Tonystarkw12/cc-switch-enhanced)（Claude Code Switch Enhanced）、[GraphPulse](https://github.com/Tonystarkw12/graphpulse)（脉冲序列时序图可视化）、[NMRagent](https://github.com/Tonystarkw12/NMRagent)（NMR 智能 Agent）、[evalpulse](https://github.com/Tonystarkw12/evalpulseprogram)（脉冲程序评测基准）、[pp2ast](https://github.com/Tonystarkw12/pp2ast)（脉冲程序 AST 语法解析器）、[nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain)（脉冲程序 LLM 后训练套件）、[topspincli](https://github.com/Tonystarkw12/topspincli)（TopSpin 命令行：数据集检查/NMRSIM 仿真/FID 处理/导出/基准评分）、[competition](https://github.com/Tonystarkw12/competition)（可解释 RNA 能量模型）、[mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve)（OpenEvolve 抗共振 MTS 朗之万积分器进化与 OpenMM 全原子迁移案例研究，附技术报告）、[nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean)（NMR 领域的 Lean 4 形式化验证：相位循环/梯度矩/采集页脚等精确性质检查与证明）、[weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai)（WeKnora 智能体转 OpenAI 兼容 API 网关：/v1/models、/v1/chat/completions、SSE 流式、会话管理）、[pomapython](https://github.com/Tonystarkw12/pomapython)（POMA 2.0 Product Operator 形式体系的 Python 封装包，CLI 调用做 PO 仿真）、[molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework)（AMBER 分子动力学课程作业：MAD2/KRAS 模拟、轨迹分析与自由能计算）、[spinachpython](https://github.com/Tonystarkw12/spinachpython)（.pp→Spinach 仿真/FID 质量评估）、[pp2label](https://github.com/Tonystarkw12/pp2label)、pp2po（脉冲程序 Product Operator 仿真/物理语义评分）、[pp2sleepy](https://github.com/Tonystarkw12/SLEEPY)（脉冲程序验证：AST/timeline→SLEEPY 自旋动力学）、prodopy-wt
+* 独立开发并部署多个科研服务：[NMR Pulse Program AI 生成平台](https://nmr.201014.xyz)、[ccse 在线服务](https://ccswitch.201014.xyz/)、[NMRagent 智能助手](https://nmragent.201014.xyz)、[GraphPulse 脉冲序列可视化器](https://graphpulse.201014.xyz) 及配套自托管服务
 
 荣誉与竞赛
 ======
@@ -59,8 +64,9 @@ redirect_from:
 * **年度优秀学生二等奖**，南方科技大学，2019 – 2020 学年
 * **年度优秀学生三等奖**，南方科技大学，2020 – 2021 学年
 * **入学优秀新生奖学金**，南方科技大学，2019 年 11 月
-* **Step Thesis 计划奖励升级**：成功申请 Step Thesis 计划，初始获 1000 元 token 奖金；两天后额度供应进一步提升至 5000 元（额度中心核验：总额 5000 元，已用 374.8839 元，剩余 4625.1161 元）
-* **Qoder 科研支持计划入选**：申请通过，获 20,000 SOTA 模型积分（限定 Sonus 顶级模型）；需于 2026 年 12 月 15 日前在 Qoder 桌面端权益中心领取，积分有效期至 2026 年 12 月 25 日 23:59
+* **Step Thesis 计划入选**：获得大模型训练 token 额度支持
+* **Qoder 科研支持计划入选**：获得科研模型积分支持
+* **阿里「百慕大」科研大模型系统**：基于个人项目申请账号成功，获得容器沙箱科研资源（32 核 AMD EPYC 9T95、64 GB 内存）及一个辅助科研的主智能体 · [平台](https://platform.bermudascope.ai/)
 
 技能
 ======
@@ -69,9 +75,10 @@ redirect_from:
 * **AI Agent 与 RAG 智能体技术**：熟练掌握 **LangChain、LangGraph、RAG（检索增强生成）** 等 Agent 架构与框架；擅长复杂长链路推理规划、多 Agent 协作流、函数调用（Function Calling / Tool Use）以及专业领域知识库体系搭建
 * **AI 本地化部署与工作流平台**：熟悉 Ollama、vLLM、sglang、strata 引擎等 AI 本地化部署推理软件；熟悉 Dify、n8n 等工作流软件与 ComfyUI 图像/视频生成、personal agents 软件
 * **Agent 生态与工具链适配 (Skills / CLI / MCP / Plugins)**：精通 Skills、CLI 命令行工具链、MCP（Model Context Protocol）协议开发与 Plugins 插件生态扩展；具备针对 **Claude Code、OpenClaw、Pi、DSH、Codex** 等多 Agent 平台与客户端的深度生态适配、跨环境协议对接与智能体工具包自研经验
-* **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈，具备前端（React、TypeScript、Vite、现代响应式 CSS）、桌面（Rust、Tauri）、移动端（鸿蒙、iOS）、后端（Python、FastAPI、Node.js）、数据库（PostgreSQL、SQLite、Vector DB、Redis）及 DevOps（Docker 容器化、Linux 环境运维、Git 与自托管云服务交付）全流程实战经验，精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）构建与自动化交付
+* **社交平台 Agent 接入与多智能体协作**：能够通过 Agent 将大模型能力接入 **微信、QQ、飞书、钉钉、小红书** 等社交平台；熟悉 **AstrBot** 等 Agent 机器人部署；熟练掌握 **Orca、Multica** 等多智能体协作软件
+* **全栈开发与系统工程**：熟练掌握现代全栈开发技术栈，具备前端（React、TypeScript、Vite、现代响应式 CSS）、桌面（Rust、Tauri）、移动端（鸿蒙、iOS）、后端（Python、FastAPI、Node.js）、数据库（PostgreSQL、SQLite、Vector DB、Redis、Elasticsearch、Neo4j）及 DevOps（Docker 容器化、Linux 环境运维、Git 与自托管云服务交付）全流程实战经验，精通 CI/CD 工作流（GitHub Actions、CNB Pipelines 等）构建与自动化交付
 * **知识库与 LLM Wiki**：精通 llmwiki 个人知识库（Tolaria vault + Postgres 向量库 DB9）构建与维护，熟悉 BM25 + 向量混合检索与知识图谱管理
-* **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付，主要来自星灵（Xingling）游戏项目；三平台小程序开发主要来自 AIlove 项目（微信、支付宝、抖音）
+* **移动端与小程序开发**：熟悉鸿蒙、iOS、Android 客户端开发与桌面端三端（Windows / macOS / Linux）跨端交付；具备微信、支付宝、抖音三平台小程序的独立开发与部署经验
 * **计算生物学与分子模拟**：熟练掌握分子对接（传统 AutoDock-Vina 与基于 AI 的 Boltz2 等）、分子动力学模拟（Molecular Dynamics, MD / OpenMM）；熟悉 DNA / RNA 二级结构预测工具（基于传统 Turner 参数的 RNAstructure、ViennaRNA 包如 RNAfold、基于深度学习的 mxfold / mxfold2 等）与 PyMOL 等 3D 分子可视化（可通过 Agent 自动化操控 PyMOL 生成分子图片与动画）；精通 Bruker TopSpin、NMR 脉冲序列设计与解析、NMRSIM 仿真验证闭环
 
 Publications
@@ -122,8 +129,8 @@ Research Experience
 
 Open Source & Engineering
 =========================
-* Core repositories: [ccse](https://github.com/Tonystarkw12/cc-switch-enhanced) (Claude Code Switch Enhanced), [GraphPulse](https://github.com/Tonystarkw12/graphpulse) (Pulse Sequence Visualizer), [NMRagent](https://github.com/Tonystarkw12/NMRagent) (AI Agent for NMR), [evalpulse](https://github.com/Tonystarkw12/evalpulseprogram) (Pulse Program Benchmark Suite), [pp2ast](https://github.com/Tonystarkw12/pp2ast) (Pulse Program AST Parser), [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain) (Pulse Program LLM Post-Training), [topspincli](https://github.com/Tonystarkw12/topspincli) (TopSpin CLI: inspection/NMRSIM/FID processing/export/benchmark), [competition](https://github.com/Tonystarkw12/competition) (Interpretable RNA Energy Model), [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve) (OpenEvolve MTS Langevin integrator benchmark & all-atom OpenMM negative-transfer case study w/ technical report), [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean) (Lean 4 formal verification for NMR: machine-checkable property proofs for phase cycles, gradient moments, acquisition footers), [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai) (WeKnora agents as OpenAI-compatible API gateway: /v1/models, /v1/chat/completions, SSE streaming, sessions), [pomapython](https://github.com/Tonystarkw12/pomapython) (Python package wrapping POMA 2.0 Product Operator formalism, CLI-callable PO simulation), [molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework) (AMBER MD coursework: MAD2/KRAS simulations, trajectory analysis, free-energy calculations), [xingling](https://github.com/Tonystarkw12/xingling) (Sci-Fi Portal), [AIlove](https://github.com/Tonystarkw12/AIlove) (AI matching, with WeChat/Alipay/Douyin mini-programs), Game Demo (Galgame-style narrative + card combat, online multiplayer and gamepad support, HarmonyOS/iOS clients), [spinachpython](https://github.com/Tonystarkw12/spinachpython) (.pp→Spinach simulation/FID quality assessment), [pp2label](https://github.com/Tonystarkw12/pp2label), pp2po (Pulse program Product Operator simulation/semantic scoring), [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY) (Pulse program validator: AST/timeline → SLEEPY spin dynamics), prodopy-wt
-* Scientific & creative cloud platforms: [NMR Pulse Program AI Platform](https://nmr.201014.xyz), [ccse Service](https://ccswitch.201014.xyz/), [NMRagent Web Assistant](https://nmragent.201014.xyz), [GraphPulse Timing Visualizer](https://graphpulse.201014.xyz), [Xingling Portal](https://xingling.201014.xyz), [AI Match](https://ailove.201014.xyz)
+* Core repositories: [ccse](https://github.com/Tonystarkw12/cc-switch-enhanced) (Claude Code Switch Enhanced), [GraphPulse](https://github.com/Tonystarkw12/graphpulse) (Pulse Sequence Visualizer), [NMRagent](https://github.com/Tonystarkw12/NMRagent) (AI Agent for NMR), [evalpulse](https://github.com/Tonystarkw12/evalpulseprogram) (Pulse Program Benchmark Suite), [pp2ast](https://github.com/Tonystarkw12/pp2ast) (Pulse Program AST Parser), [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain) (Pulse Program LLM Post-Training), [topspincli](https://github.com/Tonystarkw12/topspincli) (TopSpin CLI: inspection/NMRSIM/FID processing/export/benchmark), [competition](https://github.com/Tonystarkw12/competition) (Interpretable RNA Energy Model), [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve) (OpenEvolve MTS Langevin integrator benchmark & all-atom OpenMM negative-transfer case study w/ technical report), [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean) (Lean 4 formal verification for NMR: machine-checkable property proofs for phase cycles, gradient moments, acquisition footers), [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai) (WeKnora agents as OpenAI-compatible API gateway: /v1/models, /v1/chat/completions, SSE streaming, sessions), [pomapython](https://github.com/Tonystarkw12/pomapython) (Python package wrapping POMA 2.0 Product Operator formalism, CLI-callable PO simulation), [molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework) (AMBER MD coursework: MAD2/KRAS simulations, trajectory analysis, free-energy calculations), [spinachpython](https://github.com/Tonystarkw12/spinachpython) (.pp→Spinach simulation/FID quality assessment), [pp2label](https://github.com/Tonystarkw12/pp2label), pp2po (Pulse program Product Operator simulation/semantic scoring), [pp2sleepy](https://github.com/Tonystarkw12/SLEEPY) (Pulse program validator: AST/timeline → SLEEPY spin dynamics), prodopy-wt
+* Scientific cloud platforms: [NMR Pulse Program AI Platform](https://nmr.201014.xyz), [ccse Service](https://ccswitch.201014.xyz/), [NMRagent Web Assistant](https://nmragent.201014.xyz), [GraphPulse Timing Visualizer](https://graphpulse.201014.xyz)
 
 Honors & Competitions
 =====================
@@ -136,8 +143,9 @@ Honors & Competitions
 * **Outstanding Student Scholarship (2nd Prize)**, Southern University of Science and Technology, Academic Year 2019 – 2020
 * **Outstanding Student Scholarship (3rd Prize)**, Southern University of Science and Technology, Academic Year 2020 – 2021
 * **Outstanding Freshman Scholarship**, Southern University of Science and Technology, Nov 2019
-* **Step Thesis Program Reward Upgrade**: Selected for the Step Thesis program with an initial ¥1000 token award; two days later the quota was increased to ¥5000 (verified via the quota center: total ¥5000, used ¥374.8839, remaining ¥4625.1161)
-* **Qoder Research Support Program**: Application approved, awarded 20,000 SOTA model credits for the top-tier Sonus model; claim via the Qoder desktop benefits center before December 15, 2026, valid through 23:59 on December 25, 2026
+* **Step Thesis Program**: Selected for LLM training token support
+* **Qoder Research Support Program**: Selected for research model credits
+* **Alibaba “Bermuda” (百慕大) Research LLM System**: Successfully obtained an account through my projects, including a container sandbox (32-core AMD EPYC 9T95, 64 GB RAM) and a primary research agent · [Platform](https://platform.bermudascope.ai/)
 
 Technical Skills
 ================
@@ -146,9 +154,10 @@ Technical Skills
 * **AI Agents & RAG Frameworks**: Proficient in **LangChain, LangGraph, RAG (Retrieval-Augmented Generation)**, multi-agent orchestration, complex reasoning/planning workflows, tool calling/function execution, and domain knowledge base engineering
 * **AI Local Deployment & Workflow Platforms**: Familiar with AI local deployment inference software such as Ollama, vLLM, sglang, and the Strata engine; familiar with workflow software such as Dify and n8n, ComfyUI image/video generation, and personal agents software
 * **Agent Ecosystem & Toolchain Adaptation (Skills / CLI / MCP / Plugins)**: Expert in designing, building, and adapting Skills, CLI developer toolchains, MCP (Model Context Protocol) servers/clients, and custom Plugins; specialized in deep multi-agent platform adaptation across **Claude Code, OpenClaw, Pi, DSH, Codex**, etc.
-* **Full-Stack Development & Engineering**: Proficient in modern full-stack engineering across Frontend (React, TypeScript, Vite, Modern CSS), Desktop (Rust, Tauri), Mobile (HarmonyOS, iOS), Backend (Python, FastAPI, Node.js), Data (PostgreSQL, SQLite, Vector DB, Redis), and DevOps (Docker containerization, Linux sysadmin, Git, and self-hosted cloud platform deployment), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
+* **Social Platform Agent Integration & Multi-Agent Collaboration**: Connect LLM capabilities to social platforms including **WeChat, QQ, Feishu, DingTalk, and Xiaohongshu (RED)** through Agents; deploy Agent bots using **AstrBot**; proficient in multi-agent collaboration software such as **Orca** and **Multica**
+* **Full-Stack Development & Engineering**: Proficient in modern full-stack engineering across Frontend (React, TypeScript, Vite, Modern CSS), Desktop (Rust, Tauri), Mobile (HarmonyOS, iOS), Backend (Python, FastAPI, Node.js), Data (PostgreSQL, SQLite, Vector DB, Redis, Elasticsearch, Neo4j), and DevOps (Docker containerization, Linux sysadmin, Git, and self-hosted cloud platform deployment), expert in CI/CD workflows (GitHub Actions, CNB Pipelines, etc.) for build & automated delivery
 * **Knowledge Base & LLM Wiki**: Expert in building and maintaining llmwiki personal knowledge base (Tolaria vault + Postgres vector store DB9), familiar with BM25 + vector hybrid retrieval and knowledge graph management
-* **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, mainly from the Xingling game project; three-platform mini-program development mainly from the AIlove project (WeChat, Alipay, Douyin)
+* **Mobile & Mini-Program Development**: Proficient in HarmonyOS, iOS, and Android client development plus three-end desktop (Windows / macOS / Linux) delivery, with independent development and deployment experience across WeChat, Alipay, and Douyin mini-programs
 * **Computational Biology & Molecular Simulation**: Proficient in Molecular Docking (traditional AutoDock-Vina and AI-based Boltz2, etc.) and Molecular Dynamics (MD / OpenMM); familiar with DNA / RNA secondary structure prediction tools (Turner-parameter-based RNAstructure, ViennaRNA package such as RNAfold, deep-learning-based mxfold / mxfold2, etc.) and 3D molecular visualization such as PyMOL (including Agent-driven automation of PyMOL to generate molecular images and animations); expert in Bruker TopSpin, NMR pulse sequence design/parsing, and NMRSIM simulation loops
 
 Publications

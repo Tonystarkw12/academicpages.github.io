@@ -2,6 +2,10 @@
 title: "折腾记：我的 NAS 与家庭实验室"
 excerpt: "科研之外的时间，我的大部分都花在 NAS 和家庭实验室上——从群晖到 TrueNAS，从软路由到 HAOS，全自动智能家居与自动化运维的一手经验。"
 date: 2026-12-08
+permalink: /nas-home-lab/
+track: personal
+categories:
+  - personal-lab
 ---
 
 ## 为什么玩 NAS

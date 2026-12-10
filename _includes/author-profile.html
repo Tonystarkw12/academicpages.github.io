@@ -16,30 +16,30 @@
 
   <div class="author__content">
     <h3 class="author__name">
-      <span class="lang-zh">{{ author.name }}</span>
-      <span class="lang-en">{{ author.name_en | default: author.name }}</span>
+      <span lang="zh-CN" class="lang-zh">{{ author.name }}</span>
+      <span lang="en" class="lang-en">{{ author.name_en | default: author.name }}</span>
     </h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}
       <p class="author__bio">
-        <span class="lang-zh">{{ author.bio }}</span>
-        <span class="lang-en">{{ author.bio_en | default: author.bio }}</span>
+        <span lang="zh-CN" class="lang-zh">{{ author.bio }}</span>
+        <span lang="en" class="lang-en">{{ author.bio_en | default: author.bio }}</span>
       </p>
     {% endif %}
   </div>
 
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse"><span class="lang-zh">关注</span><span class="lang-en">Follow</span></button>
+    <button class="btn btn--inverse"><span lang="zh-CN" class="lang-zh">关注</span><span lang="en" class="lang-en">Follow</span></button>
     <ul class="author__urls social-icons">
       <!-- Font Awesome icons / Biographic information  -->
       {% if author.location %}
-        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i><span class="lang-zh">{{ author.location }}</span><span class="lang-en">{{ author.location_en | default: author.location }}</span></li>
+        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i><span lang="zh-CN" class="lang-zh">{{ author.location }}</span><span lang="en" class="lang-en">{{ author.location_en | default: author.location }}</span></li>
       {% endif %}
       {% if author.employer %}
-        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i><span class="lang-zh">{{ author.employer }}</span><span class="lang-en">{{ author.employer_en | default: author.employer }}</span></li>
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i><span lang="zh-CN" class="lang-zh">{{ author.employer }}</span><span lang="en" class="lang-en">{{ author.employer_en | default: author.employer }}</span></li>
       {% endif %}
       {% if author.lab %}
-        <li class="author__desktop"><i class="fas fa-fw fa-flask icon-pad-right" aria-hidden="true"></i><a href="{{ author.lab_uri | default: 'http://rainbow.life.tsinghua.edu.cn' }}"><span class="lang-zh">{{ author.lab }}</span><span class="lang-en">{{ author.lab_en | default: author.lab }}</span></a></li>
+        <li class="author__desktop"><i class="fas fa-fw fa-flask icon-pad-right" aria-hidden="true"></i><a href="{{ author.lab_uri | default: 'http://rainbow.life.tsinghua.edu.cn' }}"><span lang="zh-CN" class="lang-zh">{{ author.lab }}</span><span lang="en" class="lang-en">{{ author.lab_en | default: author.lab }}</span></a></li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
@@ -57,6 +57,15 @@
       {% endif %}      
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>
+      {% endif %}
+      {% if author.dayanai4s %}
+        <li><a href="{{ author.dayanai4s }}"><i class="fas fa-fw fa-users icon-pad-right" aria-hidden="true"></i>Dayan AI4S</a></li>
+      {% endif %}
+      {% if author.bohrium %}
+        <li><a href="{{ author.bohrium }}"><i class="fas fa-fw fa-atom icon-pad-right" aria-hidden="true"></i>Bohrium</a></li>
+      {% endif %}
+      {% if author.baai %}
+        <li><a href="{{ author.baai }}"><i class="fas fa-fw fa-brain icon-pad-right" aria-hidden="true"></i>BAAI Hub</a></li>
       {% endif %}
       {% if author.inspire-hep %}
         <li><a href="{{ author.inspire-hep }}"><i class="ai ai-inspire ai-fw icon-pad-right"></i>INSPIRE-HEP</a></li>
@@ -184,6 +193,9 @@
       {% endif %}
       {% if author.bilibili %}
       <li><a href="https://space.bilibili.com/{{ author.bilibili }}"><i class="fas fa-fw fa-tv icon-pad-right" aria-hidden="true"></i>Bilibili</a></li>
+      {% endif %}
+      {% if author.xiaohongshu %}
+      <li><a href="{{ author.xiaohongshu }}"><i class="fas fa-fw fa-book icon-pad-right" aria-hidden="true"></i>Xiaohongshu</a></li>
       {% endif %}
       {% if author.modelscope %}
       <li><a href="https://modelscope.cn/profile/{{ author.modelscope }}"><i class="fas fa-fw fa-cube icon-pad-right" aria-hidden="true"></i>ModelScope</a></li>

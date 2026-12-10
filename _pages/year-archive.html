@@ -2,16 +2,25 @@
 sitemap: false
 layout: archive
 permalink: /year-archive/
-title: "Blog posts"
+title: '<span lang="zh-CN" class="lang-zh">研究笔记</span><span lang="en" class="lang-en">Research Notes</span>'
+title_zh: "周子航的研究与工程笔记"
+title_en: "Research and Engineering Notes by Zihang Zhou"
+description_zh: "周子航关于 NMR、人工智能、科研工具与工程实践的研究笔记。"
+description_en: "Notes on NMR, artificial intelligence, research tools, and engineering practice by Zihang Zhou."
+modified: 2026-12-10
 author_profile: true
 redirect_from:
   - /wordpress/blog-posts/
 ---
 
 {% include base_path %}
+<p class="page__meta">
+  <span lang="zh-CN" class="lang-zh">科研与工程笔记。家庭实验室及私人内容见</span><span lang="en" class="lang-en">Research and engineering notes. For home-lab and personal content, see</span>
+  <a href="{{ base_path }}/lab/"><span lang="zh-CN" class="lang-zh">个人实验室与创作</span><span lang="en" class="lang-en">Personal Lab & Creative Work</span></a><span lang="zh-CN" class="lang-zh">。</span><span lang="en" class="lang-en">.</span>
+</p>
 {% capture written_year %}'None'{% endcapture %}
 {% for post in site.posts %}
-  {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
+  {% if post.track == 'personal' %}{% continue %}{% endif %}  {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
   {% if year != written_year %}
     <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
     {% capture written_year %}{{ year }}{% endcapture %}

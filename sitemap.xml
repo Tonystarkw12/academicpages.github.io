@@ -1,14 +1,47 @@
+---
+layout: null
+sitemap: false
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zihang.201014.xyz/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://zihang.201014.xyz/publications/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://zihang.201014.xyz/portfolio/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://zihang.201014.xyz/cv/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zihang.201014.xyz/markdown/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zihang.201014.xyz/publication/2025-nmr-pulse-generation-benchmark</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zihang.201014.xyz/portfolio/portfolio-1/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zihang.201014.xyz/portfolio/portfolio-2/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zihang.201014.xyz/portfolio/portfolio-3/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zihang.201014.xyz/portfolio/portfolio-4/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zihang.201014.xyz/portfolio/portfolio-5/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  {% assign core_routes = "/|/publications/|/portfolio/|/cv/|/year-archive/|/lab/" | split: "|" %}
+  {% for route in core_routes %}
+    {% assign doc = site.pages | where: "url", route | first %}
+    <url>
+      <loc>https://zihang.201014.xyz{{ route }}</loc>
+      {% if doc.modified %}<lastmod>{{ doc.modified | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+      <changefreq>monthly</changefreq>
+      <priority>{% if route == "/" %}1.0{% elsif route == "/publications/" or route == "/portfolio/" %}0.9{% else %}0.8{% endif %}</priority>
+    </url>
+  {% endfor %}
+  {% for doc in site.publications %}
+    {% if doc.sitemap != false %}
+      <url>
+        <loc>https://zihang.201014.xyz{{ doc.url }}</loc>
+        {% if doc.modified %}<lastmod>{{ doc.modified | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+      </url>
+    {% endif %}
+  {% endfor %}
+  {% for doc in site.portfolio %}
+    {% if doc.sitemap != false %}
+      <url>
+        <loc>https://zihang.201014.xyz{{ doc.url }}</loc>
+        {% if doc.modified %}<lastmod>{{ doc.modified | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+      </url>
+    {% endif %}
+  {% endfor %}
+  {% for doc in site.posts %}
+    {% if doc.sitemap != false %}
+      <url>
+        <loc>https://zihang.201014.xyz{{ doc.url }}</loc>
+        {% if doc.modified %}<lastmod>{{ doc.modified | date: "%Y-%m-%d" }}</lastmod>{% elsif doc.date %}<lastmod>{{ doc.date | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+      </url>
+    {% endif %}
+  {% endfor %}
 </urlset>

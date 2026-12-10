@@ -26,6 +26,7 @@
       lang = 'zh';
     }
     document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en');
     try {
       localStorage.setItem(STORAGE_KEY, lang);
     } catch (e) {}

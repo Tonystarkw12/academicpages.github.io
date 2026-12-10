@@ -14,6 +14,7 @@ title_en                 : "Zihang Zhou | NMR × AI"
 title_separator          : "-"
 name                     : &name "周子航"
 description              : &description "清华大学 NMR AI 博士生，专注于脉冲程序生成、模型微调与 AI 科研工具开发"
+last_content_update      : "2026-12-10"
 url                      : https://tonystarkw12.github.io
 baseurl                  : "/academicpages.github.io"
 repository               : "Tonystarkw12/academicpages.github.io"
@@ -43,6 +44,9 @@ author:
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  dayanai4s        : "https://science.tencent.com/dayanAI4S/person/bc6fab896b191f4300b37ed043d36b34/"
+  bohrium          : "https://www.bohrium.com/user/zihang"
+  baai             : "https://hub.baai.ac.cn/users/122492"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            :
@@ -90,11 +94,11 @@ author:
   wikipedia        : # Username
   xing             : # Username
   youtube          : # Username
-  zhihu            : "星灵技术"
-  bilibili         : "492814737"
-  xiaohongshu      : "星灵技术"
-  weixin           : "星灵技术"
-  zhishixingqiu    : "星灵技术"
+  zhihu            : # Username
+  bilibili         : # Username
+  xiaohongshu      : # URL
+  weixin           : # Username
+  zhishixingqiu    : # Username
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
@@ -111,7 +115,6 @@ breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
@@ -144,6 +147,7 @@ atom_feed:
 
 
 # SEO Related
+baidu_site_verification : "codeva-zE3UIeVa0O"
 google_site_verification :
 bing_site_verification   :
 alexa_site_verification  :
@@ -187,6 +191,20 @@ exclude:
   - .github
   - .jekyll-assets-cache
   - .sass-cache
+  - .zvec-grep
+  - .codegraph
+  - .wrangler
+  - .mimocode
+  - AGENTS.md
+  - CONTEXT.md
+  - CONTRIBUTING.md
+  - _archive
+  - _tools
+  - _templates
+  - scripts
+  - docker-compose.yaml
+  - Gemfile.lock
+  - "**/CONTEXT.md"
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
@@ -210,7 +228,6 @@ exclude:
 keep_files:
   - .git
   - .svn
-  - llms.txt
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
@@ -237,16 +254,10 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -271,15 +282,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
   # _publications
   - scope:
       path: ""
@@ -298,14 +300,6 @@ defaults:
       author_profile: true
       share: true
       comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
 
 
 # Sass/SCSS

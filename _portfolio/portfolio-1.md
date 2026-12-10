@@ -1,10 +1,18 @@
 ---
-title: '<span class="lang-zh">NMR Pulse Program AI 生成平台</span><span class="lang-en">AI NMR Pulse Sequence Generation Platform</span>'
-excerpt: '<span class="lang-zh">端到端的 NMR 脉冲程序生成、评测与验证平台：SFT+DPO 微调模型 + benchmark + NMRSIM 闭环</span><span class="lang-en">End-to-end platform for generating and benchmarking NMR pulse sequences with fine-tuned LLMs and NMRSIM closed-loop validation.</span>'
+title: '<span lang="zh-CN" class="lang-zh">NMR Pulse Program AI 生成平台</span><span lang="en" class="lang-en">AI NMR Pulse Sequence Generation Platform</span>'
+title_zh: "NMR 脉冲程序 AI 生成平台"
+title_en: "AI NMR Pulse Sequence Generation Platform"
+description_zh: "端到端的 NMR 脉冲程序生成、评测与验证平台，包含 SFT+DPO 微调模型、多级 benchmark 与 NMRSIM 闭环。"
+description_en: "End-to-end NMR pulse sequence generation, benchmarking, and validation with SFT+DPO fine-tuning and NMRSIM closed-loop verification."
+excerpt: '<span lang="zh-CN" class="lang-zh">端到端的 NMR 脉冲程序生成、评测与验证平台：SFT+DPO 微调模型 + benchmark + NMRSIM 闭环</span><span lang="en" class="lang-en">End-to-end platform for generating and benchmarking NMR pulse sequences with fine-tuned LLMs and NMRSIM closed-loop validation.</span>'
 collection: portfolio
+track: professional
+modified: 2026-12-10
 ---
 
 **[nmr.201014.xyz](https://nmr.201014.xyz)** —— 用 AI 生成并评估 NMR pulse sequence 的端到端平台。
+
+相关研究见[在研工作：NMR 脉冲程序生成模型与评测基准]({{ base_path }}/publication/2025-nmr-pulse-generation-benchmark)，更多项目见[项目索引]({{ base_path }}/portfolio/)。
 
 - 以 Qwen3.5-27B 为基座做领域微调（SFT + DPO，自建 1,800+ 偏好对数据）
 - 配套多级评测基准：observable 匹配 + strict score + coverage/confidence
