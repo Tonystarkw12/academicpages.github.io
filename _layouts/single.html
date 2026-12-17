@@ -26,11 +26,23 @@ layout: default
     <div class="page__inner-wrap">
       {% unless page.header.overlay_color or page.header.overlay_image %}
         <header>
+          {% if page.profile_page == 'home' %}
+            <svg class="profile-spectrum" viewBox="0 0 228 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 53h18l2-5 2 5h6l2-11 2 11h15l2-17 2 17h3l2-29 2 29h3l2-17 2 17h24l2-6 2 6h14l2-16 2 16h3l2-46 2 46h3l2-46 2 46h3l2-16 2 16h21l2-11 2 11h12l2-26 2 26h4l2-38 2 38h4l2-26 2 26h18l2-5 2 5h15"/>
+            </svg>
+            <p class="profile-intro__meta">
+              <strong>NMR × AI</strong>
+              {% if page.modified %}
+                <span lang="zh-CN" class="lang-zh">更新于</span><span lang="en" class="lang-en">Updated</span>
+                <time datetime="{{ page.modified | date: '%Y-%m-%d' }}">{{ page.modified | date: '%Y-%m-%d' }}</time>
+              {% endif %}
+            </p>
+          {% endif %}
           {% if page.title %}<h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}
-        {% if page.modified %}
+        {% if page.modified and page.profile_page != 'home' %}
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
         {% endif %}
         

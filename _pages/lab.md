@@ -5,7 +5,7 @@ title_zh: "周子航的个人实验室、独立开发与科幻创作"
 title_en: "Zihang Zhou's Home Lab, Independent Apps, and Creative Work"
 description_zh: "周子航科研之外的家庭实验室、独立应用、NAS 与智能家居实践、科幻小说《星灵一》及自媒体创作。"
 description_en: "Home-lab experiments, independent apps, NAS and smart-home projects, science fiction, and creative work by Zihang Zhou outside academic research."
-modified: 2026-12-10
+modified: 2026-12-17
 author_profile: true
 ---
 
@@ -19,8 +19,13 @@ author_profile: true
 
 - [折腾记：我的 NAS 与家庭实验室]({% post_url 2026-12-08-nas-home-lab %})：MoviePilot 影视自动化、PVE / Kubernetes / Docker Swarm、Prometheus / Grafana 监控、HAOS 智能家居与 NAS 选型。
 
+## 嵌入式与家庭照护
+
+- [Wi-Fi 人体感知与家庭照护]({{ base_path }}/portfolio/portfolio-8/)：借助 AI Agents 与 Arduino / ESP 工具链，为 3 个 ESP32 刷入 RuView 固件，通过 Wi-Fi 观察家人的生理特征与日常状态。
+
 ## 独立应用与游戏
 
+- [AIRI 情绪系统分支]({{ base_path }}/portfolio/portfolio-9/)：在 AI 辅助下为开源 AIRI 增加五维情绪状态、离线规则评估、长期关系羁绊与聊天提示词集成。
 - [星灵创作宇宙]({{ base_path }}/portfolio/portfolio-3/)：小说站、AI 匹配应用与自媒体矩阵。
 - [AI 情侣匹配](https://ailove.201014.xyz)（[GitHub](https://github.com/Tonystarkw12/AIlove)）：提供微信、支付宝、抖音三平台小程序。
 - **游戏 Demo**：GalGame 剧情体验 + 卡牌战斗，支持联机与手柄，配有鸿蒙、iOS、Android 客户端。
@@ -65,8 +70,13 @@ Private technology projects, independent applications, and creative work outside
 
 - [My NAS & Home Lab]({% post_url 2026-12-08-nas-home-lab %}): MoviePilot media automation, PVE / Kubernetes / Docker Swarm, Prometheus / Grafana monitoring, HAOS smart-home automation, and NAS experiments.
 
+## Embedded Systems & Family Care
+
+- [Wi-Fi Human Sensing for Family Care]({{ base_path }}/portfolio/portfolio-8/): Using AI agents and the Arduino / ESP toolchain, I flashed RuView firmware onto three ESP32 boards to observe physiological signals and daily activity in a family care setting through Wi-Fi sensing.
+
 ## Independent Apps & Games
 
+- [AIRI Emotion System Fork]({{ base_path }}/portfolio/portfolio-9/): With AI assistance, I added a five-dimensional emotion state, offline rule-based evaluation, long-term relationship progression, and chat-prompt integration to open-source AIRI.
 - [Xingling Creative Universe]({{ base_path }}/portfolio/portfolio-3/): Novel portal, AI matching app, and social channels.
 - [AI Match](https://ailove.201014.xyz) ([GitHub](https://github.com/Tonystarkw12/AIlove)): Mini-program clients for WeChat, Alipay, and Douyin.
 - **Game Demo**: GalGame-style narrative experience with card combat, online multiplayer, gamepad support, and HarmonyOS / iOS / Android clients.

@@ -28,3 +28,14 @@ package-lock.json
 .env.local
 .env.*.local
 
+
+# repowise owner-digest key (local)
+.repowise/events.key
+
+# Generated site output and local tool state
+_site_cf/
+.zvec-grep/
+.codegraph/
+.wrangler/
+.mimocode/
+.zcode/

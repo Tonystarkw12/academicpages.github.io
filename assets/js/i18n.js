@@ -63,8 +63,36 @@
         var currentLang = document.documentElement.getAttribute('data-lang') || 'zh';
         var nextLang = currentLang === 'zh' ? 'en' : 'zh';
         setLanguage(nextLang);
+        // Greedy navigation measures the translated link labels on resize.
+        window.dispatchEvent(new Event('resize'));
       });
     }
+
+    // When the overflow button first appears, greedy-nav still measures the
+    // full row. Recalculate once the button has taken its share of the row.
+    var nav = document.querySelector('.profile #site-nav');
+    if (nav && window.ResizeObserver) {
+      var menu = nav.querySelector('button');
+      var links = nav.querySelector('.visible-links');
+      var observer = new ResizeObserver(function () {
+        if (menu.offsetWidth && links.querySelector('li:not(.persist)') &&
+            links.getBoundingClientRect().right + 4 > menu.getBoundingClientRect().left) {
+          requestAnimationFrame(function () { window.dispatchEvent(new Event('resize')); });
+        }
+      });
+      observer.observe(nav);
+      observer.observe(links);
+      observer.observe(menu);
+    }
+
+    document.querySelectorAll('.masthead__actions-group a[role="button"]').forEach(function (button) {
+      button.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          button.click();
+        }
+      });
+    });
   }
 
   if (document.readyState === 'loading') {

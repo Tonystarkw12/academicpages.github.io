@@ -1,6 +1,10 @@
+---
+layout: null
+sitemap: false
+---
 # 周子航 (Zihang Zhou) - 学术主页与研究档案
 
-Last-Updated: 2026-12-10
+Last-Updated: {{ site.last_content_update }}
 
 > 个人学术主页: https://zihang.201014.xyz/
 > GitHub: https://github.com/Tonystarkw12
@@ -57,8 +61,7 @@ Last-Updated: 2026-12-10
 
 ## 荣誉与奖项
 - **第一届全球大学生生命科学挑战赛 优秀奖**（华北赛区·研究生组·赛道二：AI 基因编辑与核酸工具设计，2026 年 9 月）
-- **Step Thesis 计划入选**：获得大模型训练 token 额度支持
-- **Qoder 科研支持计划入选**：获得科研模型积分支持
-- **阿里「百慕大」科研大模型系统**：基于个人项目申请账号成功，获得容器沙箱（32 核 AMD EPYC 9T95、64 GB 内存）及一个辅助科研的主智能体。平台：https://platform.bermudascope.ai/
 - **南方科技大学 年度优秀学生奖学金**（2019–2020 二等奖、2020–2021 三等奖）
 - **南方科技大学 入学优秀新生奖学金**（2019 年 11 月）
+
+{% include research-support.md lang="zh" plain=true %}

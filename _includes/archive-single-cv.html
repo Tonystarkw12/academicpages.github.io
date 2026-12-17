@@ -6,15 +6,16 @@
   {% assign teaser = site.teaser %}
 {% endif %}
 
+{% assign title = post.title_zh | default: post.title %}
+{% if include.lang == 'en' %}
+  {% assign title = post.title_en | default: post.title %}
+{% endif %}
 {% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% else %}
-  {% assign title = post.title %}
+  {% assign title = title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
+<li class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <li>
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -36,7 +37,10 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p> {% endif %}
-    </li>
- </article>
-</div>
+    {% if include.lang == 'en' and post.in_preparation %}
+      <p class="archive__item-excerpt" itemprop="description">{{ post.description_en }}</p>
+    {% elsif post.venue %}
+      <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
+    {% endif %}
+  </article>
+</li>

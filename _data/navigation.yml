@@ -14,18 +14,22 @@ main:
     title_zh: "研究成果"
     title_en: "Publications"
     url: /publications/
+    profile_icon: book-open
 
   - title: "科研项目"
     title_zh: "科研项目"
     title_en: "Projects"
     url: /portfolio/
+    profile_icon: code-branch
 
   - title: "研究笔记"
     title_zh: "研究笔记"
     title_en: "Notes"
     url: /year-archive/
+    profile_icon: pen-to-square
 
   - title: "简历"
     title_zh: "简历"
     title_en: "CV"
     url: /cv/
+    profile_icon: file-lines

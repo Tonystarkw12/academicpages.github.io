@@ -1,0 +1,10 @@
+<nav class="profile-links" aria-label="{% if include.lang == 'en' %}Quick links{% else %}快速导航{% endif %}">
+  {% for link in site.data.navigation.main %}
+    {% if link.profile_icon %}
+      <a href="{{ base_path }}{{ link.url }}">
+        <i class="fa-solid fa-{{ link.profile_icon }}" aria-hidden="true"></i>
+        {% if include.lang == 'en' %}{{ link.title_en }}{% else %}{{ link.title_zh }}{% endif %}
+      </a>
+    {% endif %}
+  {% endfor %}
+</nav>

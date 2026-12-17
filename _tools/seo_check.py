@@ -23,7 +23,9 @@ ROUTES = {
     "/", "/publications/", "/portfolio/", "/cv/", "/year-archive/", "/lab/",
     "/publication/2025-nmr-pulse-generation-benchmark",
     "/portfolio/portfolio-1/", "/portfolio/portfolio-2/", "/portfolio/portfolio-3/",
-    "/portfolio/portfolio-4/", "/portfolio/portfolio-5/", "/about-me/", "/nas-home-lab/",
+    "/portfolio/portfolio-4/", "/portfolio/portfolio-5/", "/portfolio/portfolio-6/",
+    "/portfolio/portfolio-7/", "/portfolio/portfolio-8/", "/portfolio/portfolio-9/",
+    "/about-me/", "/nas-home-lab/",
 }
 PUBLICATION = "/publication/2025-nmr-pulse-generation-benchmark"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"

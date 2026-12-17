@@ -51,13 +51,7 @@ html { scroll-behavior: smooth; }
 }
 .author__avatar img:hover { transform: scale(1.05); }
 
-main {
-  #about, .page__content h2 {
-    margin-top: 2.2em;
-    padding-bottom: 0.3em;
-    border-bottom: 2px solid rgba(127, 127, 127, 0.22);
-  }
-}
+@import "layout/profile";
 
 a { transition: color 0.18s ease; }
 

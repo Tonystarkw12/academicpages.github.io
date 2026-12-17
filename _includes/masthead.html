@@ -3,12 +3,22 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><span class="navicon"></span></button>
+        <button type="button" aria-controls="site-menu">
+          <span class="navicon"></span>
+          <span class="visually-hidden"><span class="lang-zh">导航菜单</span><span class="lang-en">Menu</span></span>
+        </button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
             <a href="{{ base_path }}/">
-              <span class="lang-zh">{{ site.title }}</span>
-              <span class="lang-en">{{ site.title_en | default: "Zihang Zhou | NMR × AI" }}</span>
+              {% if page.profile_page %}
+                <svg class="profile-mark" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 24h5l2-8 2 8h4L18 3l3 21h3l2-14 2 14h3l2-6 2 6h3"/>
+                </svg>
+                <span class="profile-brand"><span class="lang-zh">{{ site.author.name }}</span><span class="lang-en">{{ site.author.name_en }}</span></span>
+              {% else %}
+                <span class="lang-zh">{{ site.title }}</span>
+                <span class="lang-en">{{ site.title_en | default: "Zihang Zhou | NMR × AI" }}</span>
+              {% endif %}
             </a>
           </li>
           {% for link in site.data.navigation.main %}
@@ -17,8 +27,8 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
-              <a href="{{ domain }}{{ link.url }}">
+            <li class="masthead__menu-item {% if page.url == link.url or page.url contains link.url and link.url != '/' %}selected{% endif %}">
+              <a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>
                 {% if link.title_zh and link.title_en %}
                   <span class="lang-zh">{{ link.title_zh }}</span>
                   <span class="lang-en">{{ link.title_en }}</span>
@@ -30,16 +40,17 @@
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <div class="masthead__actions-group">
-              <a id="lang-toggle" role="button" aria-label="Toggle language" title="Switch to English">
+              <a id="lang-toggle" role="button" tabindex="0" aria-label="Toggle language" title="Switch to English">
                 <i class="fa-solid fa-globe" aria-hidden="true" style="margin-right: 3px;"></i><span class="lang-btn-text">EN</span>
               </a>
-              <a role="button" id="theme-toggle-btn" aria-labelledby="theme-icon">
-                <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i>
+              <a role="button" tabindex="0" id="theme-toggle-btn">
+                <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+                <span class="visually-hidden"><span class="lang-zh">切换明暗主题</span><span class="lang-en">Toggle theme</span></span>
               </a>
             </div>
           </li>
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul id="site-menu" class="hidden-links hidden"></ul>
       </nav>
     </div>
   </div>
