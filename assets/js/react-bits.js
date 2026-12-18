@@ -10,17 +10,18 @@
 (function () {
   'use strict';
 
-  // Check user motion preferences
-  var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isHome = document.body.classList.contains('profile--home');
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var desktop = window.matchMedia('(min-width: 768px) and (hover: hover) and (pointer: fine)');
+  var effects;
 
   /* ==========================================================================
      1. Interactive Particles Canvas Background (React Bits Particles/Canvas)
      ========================================================================== */
-  function initParticlesBackground() {
-    if (prefersReducedMotion) return;
-
+  function initParticlesBackground(lightMode, signal) {
     var canvas = document.createElement('canvas');
     canvas.id = 'react-bits-canvas';
+    canvas.setAttribute('aria-hidden', 'true');
     canvas.style.position = 'fixed';
     canvas.style.top = '0';
     canvas.style.left = '0';
@@ -28,33 +29,32 @@
     canvas.style.height = '100vh';
     canvas.style.pointerEvents = 'none';
     canvas.style.zIndex = '0';
-    canvas.style.opacity = '0.55';
-    document.body.prepend(canvas);
+    canvas.style.opacity = lightMode ? '0.38' : '0.55';
 
     var ctx = canvas.getContext('2d');
     if (!ctx) return;
+    document.body.prepend(canvas);
 
-    var width, height, dpr;
+    var width, height, dpr, frame, timer;
     var particles = [];
-    var particleCount = 45; // balanced for performance and visual elegance
-    var maxDistance = 120;
+    var maxDistance = isHome ? 145 : 120;
     var mouse = { x: -9999, y: -9999, radius: 100 };
-    var isRunning = true;
 
     function resize() {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      // Navigation also dispatches resize when only the language changes.
+      var ratio = lightMode ? 1 : Math.min(window.devicePixelRatio || 1, 2);
+      if (width === window.innerWidth && height === window.innerHeight && dpr === ratio) return;
+      dpr = ratio;
       width = window.innerWidth;
       height = window.innerHeight;
       canvas.width = width * dpr;
       canvas.height = height * dpr;
       ctx.scale(dpr, dpr);
-
-      // Adjust particle count for smaller screens
-      particleCount = width < 768 ? 22 : 45;
       createParticles();
     }
 
     function createParticles() {
+      var particleCount = lightMode ? 14 : (width < 768 ? 22 : 45);
       particles = [];
       for (var i = 0; i < particleCount; i++) {
         particles.push({
@@ -69,14 +69,16 @@
 
     function getThemeColors() {
       var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      var rgb = isDark ? '0, 200, 215' : '0, 146, 202';
+      if (isHome) rgb = isDark ? '102, 216, 202' : '3, 107, 112';
       return {
-        dot: isDark ? 'rgba(0, 200, 215, 0.45)' : 'rgba(0, 146, 202, 0.4)',
-        line: isDark ? 'rgba(0, 200, 215, ' : 'rgba(0, 146, 202, '
+        dot: 'rgba(' + rgb + ', 0.45)',
+        line: 'rgba(' + rgb + ', '
       };
     }
 
     function animate() {
-      if (!isRunning) return;
+      if (signal.aborted || document.hidden) return;
       ctx.clearRect(0, 0, width, height);
 
       var colors = getThemeColors();
@@ -96,7 +98,7 @@
         var dxMouse = mouse.x - p.x;
         var dyMouse = mouse.y - p.y;
         var distMouse = Math.sqrt(dxMouse * dxMouse + dyMouse * dyMouse);
-        if (distMouse < mouse.radius) {
+        if (distMouse > 0 && distMouse < mouse.radius) {
           var force = (mouse.radius - distMouse) / mouse.radius;
           p.x -= (dxMouse / distMouse) * force * 1.5;
           p.y -= (dyMouse / distMouse) * force * 1.5;
@@ -108,7 +110,8 @@
         ctx.fillStyle = colors.dot;
         ctx.fill();
 
-        // Connect with nearby particles
+        // Phones only draw drifting dots, not the connection network.
+        if (lightMode) continue;
         for (var j = i + 1; j < particles.length; j++) {
           var p2 = particles[j];
           var dx = p.x - p2.x;
@@ -127,52 +130,65 @@
         }
       }
 
-      requestAnimationFrame(animate);
+      if (lightMode) timer = setTimeout(nextFrame, 50);
+      else nextFrame();
     }
 
-    window.addEventListener('resize', resize);
-    window.addEventListener('mousemove', function (e) {
-      mouse.x = e.clientX;
-      mouse.y = e.clientY;
-    });
-    window.addEventListener('mouseleave', function () {
-      mouse.x = -9999;
-      mouse.y = -9999;
-    });
+    function nextFrame() {
+      frame = requestAnimationFrame(animate);
+    }
 
-    // Pause animation when tab is inactive to save battery
+    function pause() {
+      cancelAnimationFrame(frame);
+      clearTimeout(timer);
+    }
+
+    window.addEventListener('resize', resize, { signal: signal });
+    if (!lightMode) {
+      window.addEventListener('mousemove', function (e) {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      }, { signal: signal });
+      document.addEventListener('mouseleave', function () {
+        mouse.x = -9999;
+        mouse.y = -9999;
+      }, { signal: signal });
+    }
+
     document.addEventListener('visibilitychange', function () {
-      if (document.hidden) {
-        isRunning = false;
-      } else {
-        isRunning = true;
-        requestAnimationFrame(animate);
-      }
+      pause();
+      if (!document.hidden) nextFrame();
+    }, { signal: signal });
+    signal.addEventListener('abort', function () {
+      pause();
+      canvas.remove();
     });
 
     resize();
-    requestAnimationFrame(animate);
+    if (!document.hidden) nextFrame();
   }
 
   /* ==========================================================================
      2. Spotlight Card Glow (React Bits Spotlight Card)
      ========================================================================== */
-  function initSpotlightCards() {
-    var cards = document.querySelectorAll(
+  function initSpotlightCards(signal) {
+    var cards = document.querySelectorAll(isHome ? '.profile-links a' :
       '.archive__item, .page__content > blockquote, .notice--info, .spotlight-card'
     );
 
     cards.forEach(function (card) {
-      if (!card.classList.contains('spotlight-card')) {
-        card.classList.add('spotlight-card');
-      }
+      var added = !card.classList.contains('spotlight-card');
+      if (added) card.classList.add('spotlight-card');
 
       card.addEventListener('mousemove', function (e) {
         var rect = card.getBoundingClientRect();
-        var x = e.clientX - rect.left;
-        var y = e.clientY - rect.top;
-        card.style.setProperty('--mouse-x', x + 'px');
-        card.style.setProperty('--mouse-y', y + 'px');
+        card.style.setProperty('--mouse-x', (e.clientX - rect.left) + 'px');
+        card.style.setProperty('--mouse-y', (e.clientY - rect.top) + 'px');
+      }, { signal: signal });
+      signal.addEventListener('abort', function () {
+        if (added) card.classList.remove('spotlight-card');
+        card.style.removeProperty('--mouse-x');
+        card.style.removeProperty('--mouse-y');
       });
     });
   }
@@ -180,11 +196,10 @@
   /* ==========================================================================
      3. Click Spark (React Bits Click Spark)
      ========================================================================== */
-  function initClickSpark() {
-    if (prefersReducedMotion) return;
-
+  function initClickSpark(signal) {
     var sparkCanvas = document.createElement('canvas');
     sparkCanvas.id = 'react-bits-spark-canvas';
+    sparkCanvas.setAttribute('aria-hidden', 'true');
     sparkCanvas.style.position = 'fixed';
     sparkCanvas.style.top = '0';
     sparkCanvas.style.left = '0';
@@ -192,27 +207,29 @@
     sparkCanvas.style.height = '100vh';
     sparkCanvas.style.pointerEvents = 'none';
     sparkCanvas.style.zIndex = '9999';
-    document.body.appendChild(sparkCanvas);
-
     var ctx = sparkCanvas.getContext('2d');
     if (!ctx) return;
+    document.body.appendChild(sparkCanvas);
 
     var sparks = [];
-    var animating = false;
+    var sparkFrame;
 
     function resizeSparkCanvas() {
       var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (sparkCanvas.width === Math.floor(window.innerWidth * dpr) &&
+          sparkCanvas.height === Math.floor(window.innerHeight * dpr)) return;
       sparkCanvas.width = window.innerWidth * dpr;
       sparkCanvas.height = window.innerHeight * dpr;
       ctx.scale(dpr, dpr);
     }
-    window.addEventListener('resize', resizeSparkCanvas);
+    window.addEventListener('resize', resizeSparkCanvas, { signal: signal });
     resizeSparkCanvas();
 
     function createSparks(x, y) {
       var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       var color = isDark ? '#00e1ec' : '#0092ca';
-      var count = 8;
+      if (isHome) color = isDark ? '#66d8ca' : '#036b70';
+      var count = isHome ? 6 : 8;
 
       for (var i = 0; i < count; i++) {
         var angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
@@ -228,10 +245,7 @@
         });
       }
 
-      if (!animating) {
-        animating = true;
-        requestAnimationFrame(updateSparks);
-      }
+      if (!sparkFrame) sparkFrame = requestAnimationFrame(updateSparks);
     }
 
     function updateSparks() {
@@ -258,25 +272,43 @@
         ctx.restore();
       }
 
-      if (sparks.length > 0) {
-        requestAnimationFrame(updateSparks);
-      } else {
-        animating = false;
-        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-      }
+      sparkFrame = sparks.length ? requestAnimationFrame(updateSparks) : null;
+    }
+
+    function clearSparks() {
+      cancelAnimationFrame(sparkFrame);
+      sparkFrame = null;
+      sparks = [];
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
     }
 
     window.addEventListener('click', function (e) {
+      if (isHome && (!e.detail || e.pointerType === 'touch')) return;
       createSparks(e.clientX, e.clientY);
+    }, { signal: signal });
+    document.addEventListener('visibilitychange', clearSparks, { signal: signal });
+    signal.addEventListener('abort', function () {
+      clearSparks();
+      sparkCanvas.remove();
     });
   }
 
-  // Initialize all effects when DOM is loaded
+  // Replace the active effects when input type, viewport or motion settings change.
   function initAll() {
-    initParticlesBackground();
-    initSpotlightCards();
-    initClickSpark();
+    if (effects) effects.abort();
+    if (reducedMotion.matches) return;
+
+    var lightMode = isHome && !desktop.matches;
+    effects = new AbortController();
+    initParticlesBackground(lightMode, effects.signal);
+    if (!lightMode) {
+      initSpotlightCards(effects.signal);
+      initClickSpark(effects.signal);
+    }
   }
+
+  reducedMotion.addEventListener('change', initAll);
+  if (isHome) desktop.addEventListener('change', initAll);
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initAll);

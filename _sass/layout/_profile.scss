@@ -1,3 +1,31 @@
+/* Keep the particle layer beneath the reading column and its controls. */
+.profile--home {
+  #main { position: relative; z-index: 1; }
+
+  .profile-links .spotlight-card::before {
+    background: radial-gradient(135px circle at var(--mouse-x, -9999px) var(--mouse-y, -9999px), rgba(41, 193, 178, 0.2), transparent 75%);
+  }
+
+  @media screen and (min-width: $medium) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    @supports (background-clip: text) or (-webkit-background-clip: text) {
+      h1.page__title strong {
+        --shine: #07949a;
+        html[data-theme="dark"] & { --shine: #d6fff7; }
+        background: linear-gradient(110deg, var(--profile-accent) 40%, var(--shine) 50%, var(--profile-accent) 60%);
+        background-size: 240% 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: shinyTextSweep 7s ease-in-out infinite;
+      }
+    }
+  }
+
+  @media print {
+    #react-bits-canvas, #react-bits-spark-canvas { display: none; }
+  }
+}
+
 /* Academic profile and CV share the same reading column. */
 .profile {
   --global-bg-color: #fbfcfc;

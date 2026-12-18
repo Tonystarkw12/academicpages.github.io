@@ -1,7 +1,7 @@
 <script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
 <script src="{{ base_path }}/assets/js/i18n.js?v={{ site.last_content_update }}"></script>
-{% unless page.profile_page %}
-<script src="{{ base_path }}/assets/js/react-bits.js"></script>
+{% unless page.profile_page == 'cv' %}
+<script src="{{ base_path }}/assets/js/react-bits.js?v={{ site.time | date: '%s' }}"></script>
 {% endunless %}
 
 {% include analytics.html %}
